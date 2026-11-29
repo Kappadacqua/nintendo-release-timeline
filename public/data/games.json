@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:41:59.228Z",
+  "generatedAt": "2026-11-29T11:53:41.921Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3290,7 +3290,7 @@
             "value": 89,
             "scale": 100,
             "normalized": 89,
-            "count": 113
+            "count": 115
           }
         },
         "user": {
@@ -3298,7 +3298,7 @@
             "value": 8.5,
             "scale": 10,
             "normalized": 85,
-            "count": 1233
+            "count": 1325
           },
           "backloggd": null
         }
