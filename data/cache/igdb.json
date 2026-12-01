@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T13:33:46.549Z",
+  "fetchedAt": "2026-12-01T20:58:32.939Z",
   "firstPartyIds": [
     164,
     408,
@@ -63184,10 +63184,10 @@
         }
       ],
       "cover": {
-        "id": 600454,
-        "image_id": "cocvba"
+        "id": 644428,
+        "image_id": "codt8s"
       },
-      "first_release_date": 1814313600,
+      "first_release_date": 1804118400,
       "genres": [
         {
           "id": 8,
@@ -63224,13 +63224,13 @@
       ],
       "release_dates": [
         {
-          "id": 963173,
-          "date": 1814313600,
+          "id": 999693,
+          "date": 1804118400,
           "platform": 508,
           "y": 2027,
           "date_format": {
-            "id": 4,
-            "format": "YYYYQ2"
+            "id": 0,
+            "format": "YYYYMMDD"
           },
           "release_region": {
             "id": 8,
@@ -63239,6 +63239,24 @@
         }
       ],
       "screenshots": [
+        {
+          "id": 2005832,
+          "height": 1080,
+          "image_id": "sc16zpk",
+          "width": 1920
+        },
+        {
+          "id": 2005833,
+          "height": 1080,
+          "image_id": "sc16zpl",
+          "width": 1920
+        },
+        {
+          "id": 2005834,
+          "height": 1080,
+          "image_id": "sc16zpm",
+          "width": 1920
+        },
         {
           "id": 1918442,
           "height": 513,

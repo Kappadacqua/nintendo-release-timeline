@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:34:59.282Z",
+  "generatedAt": "2026-12-01T20:59:19.449Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3823,13 +3823,13 @@
             "value": 83,
             "scale": 100,
             "normalized": 83,
-            "count": 14
+            "count": 15
           },
           "metacritic": {
             "value": 83,
             "scale": 100,
             "normalized": 83,
-            "count": 35
+            "count": 39
           }
         },
         "user": {
@@ -3837,7 +3837,7 @@
             "value": 6.5,
             "scale": 10,
             "normalized": 65,
-            "count": 247
+            "count": 232
           },
           "backloggd": null
         }
@@ -4007,7 +4007,8 @@
       "links": {
         "backloggd": "https://backloggd.com/games/mouse-work/",
         "wikipedia": "https://en.wikipedia.org/wiki/Mouse_Work",
-        "nintendoWiki": "https://nintendo.fandom.com/wiki/Mouse_Work"
+        "nintendoWiki": "https://nintendo.fandom.com/wiki/Mouse_Work",
+        "nintendoStore": "https://www.nintendo.com/us/store/products/mouse-work-switch-2/"
       },
       "dateHistory": [
         {
@@ -4149,24 +4150,20 @@
       "id": "igdb:417186",
       "kind": "game",
       "title": "Kirby and the World Beyond",
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvba.jpg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codt8s.jpg",
       "summary": "Get ready to freely explore the World Beyond using Copy Abilities in Kirby and the World Beyond, the latest 3D Kirby adventure, coming to Nintendo Switch 2 in spring 2027!",
-      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc154a2.jpg",
+      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc16zpk.jpg",
       "developer": "HAL Laboratory",
       "genres": [
         "Platform",
         "Adventure"
       ],
       "releaseDates": {
-        "JP": null,
-        "EU": null,
-        "NA": null
+        "JP": "2027-03-04",
+        "EU": "2027-03-04",
+        "NA": "2027-03-04"
       },
-      "firstReleaseDate": null,
-      "vagueRelease": {
-        "year": 2027,
-        "label": "Q2 2027"
-      },
+      "firstReleaseDate": "2027-03-04",
       "exclusivity": "exclusive",
       "firstParty": true,
       "alsoOnSwitch1": false,
@@ -4186,7 +4183,17 @@
         "wikipedia": "https://en.wikipedia.org/wiki/Kirby_and_the_World_Beyond",
         "nintendoWiki": "https://nintendo.fandom.com/wiki/Kirby_and_the_World_Beyond",
         "nintendoStore": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
-      }
+      },
+      "dateHistory": [
+        {
+          "date": "2026-09-26",
+          "firstReleaseDate": null
+        },
+        {
+          "date": "2026-12-01",
+          "firstReleaseDate": "2027-03-04"
+        }
+      ]
     },
     {
       "id": "igdb:405438",

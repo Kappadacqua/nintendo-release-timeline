@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T13:34:27.989Z",
+  "fetchedAt": "2026-12-01T20:59:13.505Z",
   "wikipediaBySlug": {
     "pokemon-champions": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Champions",
     "mario-kart-world": "https://en.wikipedia.org/wiki/Mario_Kart_World",
@@ -37,7 +37,9 @@
     "xenoblade-chronicles-definitive-edition": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles:_Definitive_Edition",
     "xenoblade-chronicles-2": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2",
     "xenoblade-chronicles-3": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3",
-    "pikmin-4": "https://en.wikipedia.org/wiki/Pikmin_4"
+    "pikmin-4": "https://en.wikipedia.org/wiki/Pikmin_4",
+    "pokemon-waves": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Waves",
+    "pokemon-winds": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Winds"
   },
   "wikipediaByTitle": {
     "Super Mario Party Jamboree": "https://en.wikipedia.org/wiki/Super_Mario_Party_Jamboree",
@@ -175,7 +177,11 @@
     "xenoblade-chronicles-2": "xenoblade-chronicles-2-switch",
     "xenoblade-chronicles-3": "xenoblade-chronicles-3-switch",
     "pikmin-4": "pikmin-4-switch",
-    "super-mario-galaxy-plus-super-mario-galaxy-2": "super-mario-galaxy-plus-super-mario-galaxy-2-switch"
+    "super-mario-galaxy-plus-super-mario-galaxy-2": "super-mario-galaxy-plus-super-mario-galaxy-2-switch",
+    "pokemon-waves": "pokemon-waves-switch-2",
+    "pokemon-winds": "pokemon-winds-switch-2",
+    "xenoblade-chronicles-3-nintendo-switch-2-edition": "xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2",
+    "mouse-work": "mouse-work-switch-2"
   },
   "opencriticBySlug": {
     "pokemon-champions": "20303",

@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-11-30T13:33:46.549Z",
+  "fetchedAt": "2026-12-01T20:58:32.939Z",
   "opencritic": {
     "enabled": true,
-    "searchesUsed": 0,
-    "requestsUsed": 3,
+    "searchesUsed": 9,
+    "requestsUsed": 1,
     "budgetExhausted": false,
     "stoppedBecause": null,
     "errors": [],
@@ -11,9 +11,9 @@
   },
   "metacritic": {
     "enabled": true,
-    "due": 6,
-    "checked": 6,
-    "requestsUsed": 6,
+    "due": 1,
+    "checked": 1,
+    "requestsUsed": 1,
     "budgetExhausted": false,
     "stoppedBecause": null,
     "errors": []
