@@ -665,6 +665,21 @@
       "criticCount": 39,
       "user": 6.5,
       "userCount": 232
+    },
+    "igdb:405448": {
+      "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
+      "url": "https://www.metacritic.com/game/xenoblade-chronicles-3/",
+      "checkedAt": "2026-12-03T02:10:49.364Z",
+      "status": "ok",
+      "matchedTitle": "Xenoblade Chronicles 3",
+      "inheritedFrom": "xenoblade-chronicles-3",
+      "name": "Xenoblade Chronicles 3",
+      "platform": "nintendo-switch-2",
+      "critic": null,
+      "criticCount": null,
+      "user": 8.8,
+      "userCount": 1949,
+      "criticTbd": true
     }
   }
 }

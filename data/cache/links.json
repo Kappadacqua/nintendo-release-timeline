@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T20:59:13.505Z",
+  "fetchedAt": "2026-12-03T02:10:47.090Z",
   "wikipediaBySlug": {
     "pokemon-champions": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Champions",
     "mario-kart-world": "https://en.wikipedia.org/wiki/Mario_Kart_World",
@@ -39,7 +39,8 @@
     "xenoblade-chronicles-3": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3",
     "pikmin-4": "https://en.wikipedia.org/wiki/Pikmin_4",
     "pokemon-waves": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Waves",
-    "pokemon-winds": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Winds"
+    "pokemon-winds": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Winds",
+    "kirby-and-the-world-beyond": "https://en.wikipedia.org/wiki/Kirby_and_the_World_Beyond"
   },
   "wikipediaByTitle": {
     "Super Mario Party Jamboree": "https://en.wikipedia.org/wiki/Super_Mario_Party_Jamboree",

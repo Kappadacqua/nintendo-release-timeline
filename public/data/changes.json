@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-01T20:59:19.449Z",
+  "generatedAt": "2026-12-03T02:11:01.370Z",
   "changes": [
+    {
+      "date": "2026-12-03",
+      "id": "igdb:405448",
+      "type": "reviews-in",
+      "source": "opencritic",
+      "normalized": 88
+    },
     {
       "date": "2026-11-12",
       "id": "igdb:417169",

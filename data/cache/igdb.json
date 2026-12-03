@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T20:58:32.939Z",
+  "fetchedAt": "2026-12-03T02:10:06.415Z",
   "firstPartyIds": [
     164,
     408,
@@ -2936,6 +2936,9 @@
     306198,
     317934,
     245690,
+    388800,
+    388799,
+    388802,
     419191,
     306607,
     388803,
@@ -42892,6 +42895,26 @@
           }
         }
       ],
+      "screenshots": [
+        {
+          "id": 1938422,
+          "height": 759,
+          "image_id": "sc15jp2",
+          "width": 1350
+        },
+        {
+          "id": 1938424,
+          "height": 759,
+          "image_id": "sc15jp4",
+          "width": 1350
+        },
+        {
+          "id": 1938423,
+          "height": 759,
+          "image_id": "sc15jp3",
+          "width": 1350
+        }
+      ],
       "slug": "pokemon-scarlet-the-hidden-treasure-of-area-zero-part-2-the-indigo-disk",
       "summary": "In this adventure, you'll be transferred from Naranja Academy to its sister school, Blueberry Academy. Unlike Naranja Academy, with its long and rich history, this school was only recently established and has a focus on teaching Pokémon battles. What's unique about Blueberry Academy is that a large part of it is actually in the sea! Attend lessons, mingle with the local students and experience a new school life that's anything but ordinary.\n\n- You need to have completed the ending of Pokémon Scarlet and Part 1: The Teal Mask to access the main story of Part 2: The Indigo Disk.",
       "websites": [
@@ -42909,6 +42932,14 @@
           "type": {
             "id": 24,
             "type": "Nintendo"
+          }
+        },
+        {
+          "id": 1127649,
+          "url": "https://scarletviolet.pokemon.com/en-us/dlc/",
+          "type": {
+            "id": 1,
+            "type": "Official Website"
           }
         }
       ],
@@ -56011,16 +56042,16 @@
       ],
       "screenshots": [
         {
-          "id": 992219,
-          "height": 1080,
-          "image_id": "scl9ln",
-          "width": 1920
-        },
-        {
           "id": 992215,
           "height": 1080,
           "image_id": "scl9lj",
           "width": 1920
+        },
+        {
+          "id": 1854859,
+          "height": 720,
+          "image_id": "sc13r7v",
+          "width": 1280
         },
         {
           "id": 992216,
@@ -56035,10 +56066,10 @@
           "width": 1280
         },
         {
-          "id": 1854859,
-          "height": 720,
-          "image_id": "sc13r7v",
-          "width": 1280
+          "id": 992219,
+          "height": 1080,
+          "image_id": "scl9ln",
+          "width": 1920
         }
       ],
       "slug": "xenoblade-chronicles-3-dlc-wave-3",
@@ -58718,8 +58749,8 @@
         }
       ],
       "cover": {
-        "id": 565342,
-        "image_id": "coc47y"
+        "id": 638819,
+        "image_id": "codowz"
       },
       "first_release_date": 1567555200,
       "genres": [
@@ -59376,8 +59407,8 @@
     {
       "id": 344727,
       "cover": {
-        "id": 563545,
-        "image_id": "coc2u1"
+        "id": 640317,
+        "image_id": "codq2l"
       },
       "first_release_date": 1572998400,
       "genres": [
@@ -60436,6 +60467,276 @@
           "type": {
             "id": 24,
             "type": "Nintendo"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 13,
+        "type": "Pack / Addon"
+      }
+    },
+    {
+      "id": 388799,
+      "artworks": [
+        {
+          "id": 309365,
+          "alpha_channel": false,
+          "height": 1350,
+          "image_id": "ar6mph",
+          "width": 2400,
+          "artwork_type": 1
+        }
+      ],
+      "cover": {
+        "id": 604406,
+        "image_id": "cocyd2"
+      },
+      "first_release_date": 1580169600,
+      "genres": [
+        {
+          "id": 4,
+          "name": "Fighting"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 415592,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        }
+      ],
+      "name": "Super Smash Bros. Ultimate: X's Armor and Helmet",
+      "parent_game": {
+        "id": 90101,
+        "name": "Super Smash Bros. Ultimate"
+      },
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 968069,
+          "date": 1580169600,
+          "platform": 130,
+          "y": 2020,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 1927431,
+          "height": 1080,
+          "image_id": "sc15b7r",
+          "width": 1920
+        }
+      ],
+      "slug": "super-smash-bros-ultimate-xs-armor-and-helmet",
+      "websites": [
+        {
+          "id": 1120919,
+          "url": "https://www.nintendo.com/us/store/products/costumexs-armor-and-helmet-70050000018628-switch/",
+          "type": {
+            "id": 24,
+            "type": "Nintendo"
+          }
+        },
+        {
+          "id": 1120920,
+          "url": "https://www.ssbwiki.com/Downloadable_content_(SSBU)",
+          "type": {
+            "id": 2,
+            "type": "Community Wiki"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 13,
+        "type": "Pack / Addon"
+      }
+    },
+    {
+      "id": 388800,
+      "artworks": [
+        {
+          "id": 309364,
+          "alpha_channel": false,
+          "height": 1350,
+          "image_id": "ar6mpg",
+          "width": 2400,
+          "artwork_type": 1
+        }
+      ],
+      "cover": {
+        "id": 604401,
+        "image_id": "cocycx"
+      },
+      "first_release_date": 1580169600,
+      "genres": [
+        {
+          "id": 4,
+          "name": "Fighting"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 415591,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        }
+      ],
+      "name": "Super Smash Bros. Ultimate: Altaïr Outfit and Hood",
+      "parent_game": {
+        "id": 90101,
+        "name": "Super Smash Bros. Ultimate"
+      },
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 968065,
+          "date": 1580169600,
+          "platform": 130,
+          "y": 2020,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 1927419,
+          "height": 1080,
+          "image_id": "sc15b7f",
+          "width": 1920
+        }
+      ],
+      "slug": "super-smash-bros-ultimate-altair-outfit-and-hood",
+      "websites": [
+        {
+          "id": 1120917,
+          "url": "https://www.nintendo.com/us/store/products/costumealtair-outfit-and-hood-70050000018626-switch/",
+          "type": {
+            "id": 24,
+            "type": "Nintendo"
+          }
+        },
+        {
+          "id": 1120918,
+          "url": "https://www.ssbwiki.com/Downloadable_content_(SSBU)",
+          "type": {
+            "id": 2,
+            "type": "Community Wiki"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 13,
+        "type": "Pack / Addon"
+      }
+    },
+    {
+      "id": 388802,
+      "artworks": [
+        {
+          "id": 309366,
+          "alpha_channel": false,
+          "height": 1350,
+          "image_id": "ar6mpi",
+          "width": 2400,
+          "artwork_type": 1
+        }
+      ],
+      "cover": {
+        "id": 604407,
+        "image_id": "cocyd3"
+      },
+      "first_release_date": 1580169600,
+      "genres": [
+        {
+          "id": 4,
+          "name": "Fighting"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 415593,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        }
+      ],
+      "name": "Super Smash Bros. Ultimate: MegaMan.EXE's Armor and Helmet",
+      "parent_game": {
+        "id": 90101,
+        "name": "Super Smash Bros. Ultimate"
+      },
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 968070,
+          "date": 1580169600,
+          "platform": 130,
+          "y": 2020,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 1927432,
+          "height": 540,
+          "image_id": "sc15b7s",
+          "width": 960
+        }
+      ],
+      "slug": "super-smash-bros-ultimate-megaman-dot-exes-armor-and-helmet",
+      "websites": [
+        {
+          "id": 1120922,
+          "url": "https://www.nintendo.com/us/store/products/costumemegaman-exes-armor-and-helmet-70050000018629-switch/",
+          "type": {
+            "id": 24,
+            "type": "Nintendo"
+          }
+        },
+        {
+          "id": 1120923,
+          "url": "https://www.ssbwiki.com/Downloadable_content_(SSBU)",
+          "type": {
+            "id": 2,
+            "type": "Community Wiki"
           }
         }
       ],
@@ -63184,8 +63485,8 @@
         }
       ],
       "cover": {
-        "id": 644428,
-        "image_id": "codt8s"
+        "id": 644943,
+        "image_id": "codtn3"
       },
       "first_release_date": 1804118400,
       "genres": [
@@ -64801,6 +65102,7 @@
         "id": 604788,
         "image_id": "cocyno"
       },
+      "first_release_date": 1517356800,
       "genres": [
         {
           "id": 12,
@@ -64838,6 +65140,22 @@
       },
       "platforms": [
         130
+      ],
+      "release_dates": [
+        {
+          "id": 1000525,
+          "date": 1517356800,
+          "platform": 130,
+          "y": 2018,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
       ],
       "slug": "xenoblade-chronicles-2-new-quests-pack",
       "summary": "•Sunken Boosters\n•The Trendy Patissier\n•Artisanal Accessories\n•Hot Spring Bonanza\n•Mystery Launch Codes\n\n•A Smith's Pastime\n•A Hat Fit for a Lady\n•Making Love Source\n•A Mercenary's Honor\n•Merclibay's Mightiest\n\n•Nopon of Good Tastes\n•Cleared of All Charges\n•Beneath the Aurora\n•Upgrades and Tinkering\n•Most Awful News?!\n\n•Passion of the Artisan\n•M.I.A. Nopon\n•Industrial Sort of Tour\n•Midnight Feasting\n•The Lone Watchman",
@@ -66823,8 +67141,24 @@
       "first_release_date": 1581465600,
       "genres": [
         {
+          "id": 12,
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "id": 15,
+          "name": "Strategy"
+        },
+        {
           "id": 16,
           "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "id": 24,
+          "name": "Tactical"
+        },
+        {
+          "id": 31,
+          "name": "Adventure"
         }
       ],
       "involved_companies": [
