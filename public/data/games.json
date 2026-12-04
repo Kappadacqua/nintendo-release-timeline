@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:11:01.370Z",
+  "generatedAt": "2026-12-04T04:14:03.661Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -1182,50 +1182,6 @@
       }
     },
     {
-      "id": "igdb:358531",
-      "kind": "game",
-      "title": "Chillin' by the Fire",
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7ig.jpg",
-      "summary": "Campfires. Humanity's oldest social network.",
-      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/scyays.jpg",
-      "developer": null,
-      "genres": [
-        "Simulator"
-      ],
-      "releaseDates": {
-        "JP": "2025-07-31",
-        "EU": "2025-07-31",
-        "NA": "2025-07-31"
-      },
-      "firstReleaseDate": "2025-07-31",
-      "exclusivity": "exclusive",
-      "firstParty": false,
-      "alsoOnSwitch1": false,
-      "onOtherConsoles": false,
-      "scores": {
-        "critic": {
-          "opencritic": null,
-          "metacritic": null
-        },
-        "user": {
-          "metacritic": {
-            "value": 5.4,
-            "scale": 10,
-            "normalized": 54,
-            "count": 5
-          },
-          "backloggd": null
-        }
-      },
-      "links": {
-        "backloggd": "https://backloggd.com/games/chillin-by-the-fire/",
-        "opencritic": "https://opencritic.com/game/19034/chillin-by-the-fire",
-        "metacritic": "https://www.metacritic.com/game/chillin-by-the-fire/",
-        "wikipedia": "https://en.wikipedia.org/wiki/Chillin'_by_the_Fire",
-        "nintendoStore": "https://www.nintendo.com/us/store/products/chillin-by-the-fire-switch-2/"
-      }
-    },
-    {
       "id": "igdb:338077",
       "kind": "game",
       "title": "Drag x Drive",
@@ -2012,77 +1968,6 @@
         "metacritic": "https://www.metacritic.com/game/pool-room-billiard/",
         "wikipedia": "https://en.wikipedia.org/wiki/Pool_Room_Billiard",
         "nintendoStore": "https://www.nintendo.com/us/store/products/pool-room-billiard-switch-2/"
-      }
-    },
-    {
-      "id": "igdb:388428",
-      "kind": "game",
-      "title": "Tokyo Scramble",
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfsd.jpg",
-      "summary": "In this survival puzzle action set deep below Tokyo, clear thinking and split-second decisions could mean the difference between life and death.",
-      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc11ob6.jpg",
-      "developer": "adglobe",
-      "genres": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "releaseDates": {
-        "JP": "2026-02-11",
-        "EU": "2026-02-11",
-        "NA": "2026-02-11"
-      },
-      "firstReleaseDate": "2026-02-11",
-      "exclusivity": "exclusive",
-      "firstParty": false,
-      "alsoOnSwitch1": false,
-      "onOtherConsoles": false,
-      "scores": {
-        "critic": {
-          "opencritic": {
-            "value": 52,
-            "scale": 100,
-            "normalized": 52,
-            "count": 7
-          },
-          "metacritic": {
-            "value": 43,
-            "scale": 100,
-            "normalized": 43,
-            "count": 11
-          }
-        },
-        "user": {
-          "metacritic": {
-            "value": 5.8,
-            "scale": 10,
-            "normalized": 58,
-            "count": 28
-          },
-          "backloggd": null
-        }
-      },
-      "links": {
-        "backloggd": "https://backloggd.com/games/tokyo-scramble/",
-        "opencritic": "https://opencritic.com/game/20062/tokyo-scramble",
-        "metacritic": "https://www.metacritic.com/game/tokyo-scramble/",
-        "wikipedia": "https://en.wikipedia.org/wiki/Tokyo_Scramble",
-        "nintendoStore": "https://www.nintendo.com/us/store/products/tokyo-scramble-switch-2/"
-      },
-      "scoreHistory": {
-        "metacriticUser": [
-          {
-            "date": "2026-10-01",
-            "normalized": 56
-          },
-          {
-            "date": "2026-10-09",
-            "normalized": 59
-          },
-          {
-            "date": "2026-11-14",
-            "normalized": 58
-          }
-        ]
       }
     },
     {
@@ -3467,146 +3352,6 @@
       }
     },
     {
-      "id": "igdb:403828",
-      "kind": "game",
-      "title": "Beyond the Dark: Nightwatch",
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8tl.jpg",
-      "summary": "Beyond the Dark: Nightwatch is an asymmetrical cooperative horror game where one player explores a mysterious house in first-person while being hunted by the Gloam, while the other observes through security cameras and guides them. Survival depends entirely on communication and trust between players who see the world from completely different perspectives.",
-      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc15lrn.jpg",
-      "developer": "Atlantis Studio",
-      "genres": [
-        "Adventure"
-      ],
-      "releaseDates": {
-        "JP": "2026-10-22",
-        "EU": "2026-10-22",
-        "NA": "2026-10-22"
-      },
-      "firstReleaseDate": "2026-10-22",
-      "exclusivity": "exclusive",
-      "firstParty": false,
-      "alsoOnSwitch1": false,
-      "onOtherConsoles": false,
-      "scores": {
-        "critic": {
-          "opencritic": null,
-          "metacritic": {
-            "value": 48,
-            "scale": 100,
-            "normalized": 48,
-            "count": 7
-          }
-        },
-        "user": {
-          "metacritic": {
-            "value": 7.2,
-            "scale": 10,
-            "normalized": 72,
-            "count": 36
-          },
-          "backloggd": null
-        }
-      },
-      "links": {
-        "backloggd": "https://backloggd.com/games/beyond-the-dark-nightwatch/",
-        "opencritic": "https://opencritic.com/game/21577/beyond-the-dark-nightwatch",
-        "metacritic": "https://www.metacritic.com/game/beyond-the-dark-nightwatch/",
-        "wikipedia": "https://en.wikipedia.org/wiki/Beyond_the_Dark%3A_Nightwatch"
-      },
-      "dateHistory": [
-        {
-          "date": "2026-09-26",
-          "firstReleaseDate": null
-        },
-        {
-          "date": "2026-10-09",
-          "firstReleaseDate": "2026-10-22"
-        }
-      ],
-      "scoreHistory": {
-        "metacritic": [
-          {
-            "date": "2026-10-24",
-            "normalized": 46
-          },
-          {
-            "date": "2026-10-28",
-            "normalized": 49
-          },
-          {
-            "date": "2026-11-30",
-            "normalized": 48
-          }
-        ],
-        "metacriticUser": [
-          {
-            "date": "2026-10-25",
-            "normalized": 45
-          },
-          {
-            "date": "2026-10-26",
-            "normalized": 59
-          },
-          {
-            "date": "2026-10-27",
-            "normalized": 54
-          },
-          {
-            "date": "2026-10-28",
-            "normalized": 63
-          },
-          {
-            "date": "2026-10-29",
-            "normalized": 55
-          },
-          {
-            "date": "2026-10-30",
-            "normalized": 57
-          },
-          {
-            "date": "2026-10-31",
-            "normalized": 58
-          },
-          {
-            "date": "2026-11-01",
-            "normalized": 59
-          },
-          {
-            "date": "2026-11-02",
-            "normalized": 60
-          },
-          {
-            "date": "2026-11-04",
-            "normalized": 57
-          },
-          {
-            "date": "2026-11-10",
-            "normalized": 58
-          },
-          {
-            "date": "2026-11-11",
-            "normalized": 56
-          },
-          {
-            "date": "2026-11-14",
-            "normalized": 67
-          },
-          {
-            "date": "2026-11-15",
-            "normalized": 68
-          },
-          {
-            "date": "2026-11-23",
-            "normalized": 69
-          },
-          {
-            "date": "2026-11-30",
-            "normalized": 72
-          }
-        ]
-      }
-    },
-    {
       "id": "igdb:405451",
       "kind": "game",
       "title": "Nintendo Switch Sports Resort",
@@ -3846,7 +3591,7 @@
         "backloggd": "https://backloggd.com/games/pikmin-4-nintendo-switch-2-edition-plus-dandori-academy/",
         "opencritic": "https://opencritic.com/game/21711/pikmin-4-nintendo-switch-2-edition-dandori-academy",
         "metacritic": "https://www.metacritic.com/game/pikmin-4-nintendo-switch-2-edition-plus-dandori/",
-        "wikipedia": "https://en.wikipedia.org/wiki/Pikmin_4",
+        "wikipedia": "https://en.wikipedia.org/wiki/Pikmin_4_%E2%80%93_Nintendo_Switch_2_Edition_%2B_Dandori_Academy",
         "nintendoWiki": "https://nintendo.fandom.com/wiki/Pikmin_4",
         "nintendoStore": "https://www.nintendo.com/us/store/products/pikmin-4-nintendo-switch-2-edition-plus-dandori-academy-switch-2/"
       },
@@ -3971,7 +3716,7 @@
             "value": 8.8,
             "scale": 10,
             "normalized": 88,
-            "count": 1949,
+            "count": 1956,
             "inheritedFrom": "xenoblade-chronicles-3"
           },
           "backloggd": null

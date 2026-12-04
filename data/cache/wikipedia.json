@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T02:10:06.415Z",
+  "fetchedAt": "2026-12-04T04:13:10.418Z",
   "pages": [
     {
       "title": "Mario Kart World",
@@ -77,11 +77,6 @@
       "igdbSlug": null
     },
     {
-      "title": "Chillin' by the Fire",
-      "wikidataId": null,
-      "igdbSlug": null
-    },
-    {
       "title": "The Touryst: Deluxe",
       "wikidataId": null,
       "igdbSlug": null
@@ -132,11 +127,6 @@
       "igdbSlug": null
     },
     {
-      "title": "Tokyo Scramble",
-      "wikidataId": null,
-      "igdbSlug": null
-    },
-    {
       "title": "Pokémon Winds and Waves",
       "wikidataId": "Q138499194",
       "igdbSlug": null
@@ -177,11 +167,6 @@
       "igdbSlug": null
     },
     {
-      "title": "Beyond the Dark: Nightwatch",
-      "wikidataId": "Q140042327",
-      "igdbSlug": null
-    },
-    {
       "title": "Onyx: The Dark Grip",
       "wikidataId": "Q141426404",
       "igdbSlug": null
@@ -210,6 +195,16 @@
       "title": "Putty World",
       "wikidataId": null,
       "igdbSlug": null
+    },
+    {
+      "title": "Funghi Days",
+      "wikidataId": null,
+      "igdbSlug": null
+    },
+    {
+      "title": "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy",
+      "wikidataId": null,
+      "igdbSlug": null
     }
   ],
   "matches": {
@@ -228,7 +223,6 @@
     "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV": 338071,
     "Splatoon Raiders": 348977,
     "Bit Boy!! Arcade 2": null,
-    "Chillin' by the Fire": 358531,
     "The Touryst: Deluxe": 368773,
     "Fire Emblem: Fortune's Weave": 366896,
     "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park": 366881,
@@ -239,7 +233,6 @@
     "Orbitals (video game)": 381237,
     "SIMPLE Series for Nintendo Switch 2 Vol.1 THE Mahjong": null,
     "Pool Room Billiard": 386785,
-    "Tokyo Scramble": 388428,
     "Pokémon Winds and Waves": null,
     "EFootball Kick-Off!": 388431,
     "Card & Casino": 399617,
@@ -248,12 +241,13 @@
     "Nintendo Switch Sports Resort": 405451,
     "The Legend of Zelda: Ocarina of Time (2026 video game)": 405460,
     "Derby Stallion 2": 405468,
-    "Beyond the Dark: Nightwatch": 403828,
     "Onyx: The Dark Grip": 417170,
     "Metroid Ravenous": 408719,
     "Kirby and the World Beyond": 417186,
     "Xenoblade Genesis": 405450,
     "Chit Chat Party!": null,
-    "Putty World": null
+    "Putty World": null,
+    "Funghi Days": null,
+    "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy": 417169
   }
 }

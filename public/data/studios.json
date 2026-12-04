@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-03T02:11:01.370Z",
+  "generatedAt": "2026-12-04T04:14:03.661Z",
   "studios": [
-    {
-      "name": "Monolith Soft",
-      "url": "https://nintendo.fandom.com/wiki/Monolith_Soft",
-      "category": "first-party",
-      "game": {
-        "id": "igdb:405448",
-        "title": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
-        "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7ms.jpg",
-        "date": "2026-12-03"
-      },
-      "hasSwitch2Game": true
-    },
     {
       "name": "Nitrome",
       "url": null,
@@ -62,6 +50,18 @@
       "hasSwitch2Game": true
     },
     {
+      "name": "Monolith Soft",
+      "url": "https://nintendo.fandom.com/wiki/Monolith_Soft",
+      "category": "first-party",
+      "game": {
+        "id": "igdb:405448",
+        "title": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
+        "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7ms.jpg",
+        "date": "2026-12-03"
+      },
+      "hasSwitch2Game": true
+    },
+    {
       "name": "Nintendo EPD Production Group No. 10",
       "url": "https://nintendo.fandom.com/wiki/Nintendo_EPD_Production_Group_No._10",
       "category": "first-party",
@@ -82,18 +82,6 @@
         "title": "The Legend of Zelda: Ocarina of Time",
         "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv5r.jpg",
         "date": "2026-11-05"
-      },
-      "hasSwitch2Game": true
-    },
-    {
-      "name": "Atlantis Studio",
-      "url": null,
-      "category": "third-party",
-      "game": {
-        "id": "igdb:403828",
-        "title": "Beyond the Dark: Nightwatch",
-        "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8tl.jpg",
-        "date": "2026-10-22"
       },
       "hasSwitch2Game": true
     },
@@ -202,18 +190,6 @@
         "title": "Mario Tennis Fever",
         "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coag5n.jpg",
         "date": "2026-02-12"
-      },
-      "hasSwitch2Game": true
-    },
-    {
-      "name": "adglobe",
-      "url": null,
-      "category": "third-party",
-      "game": {
-        "id": "igdb:388428",
-        "title": "Tokyo Scramble",
-        "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfsd.jpg",
-        "date": "2026-02-11"
       },
       "hasSwitch2Game": true
     },

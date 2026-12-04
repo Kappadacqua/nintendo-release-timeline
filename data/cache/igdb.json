@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T02:10:06.415Z",
+  "fetchedAt": "2026-12-04T04:13:10.418Z",
   "firstPartyIds": [
     164,
     408,
@@ -2338,7 +2338,6 @@
     341062,
     328592,
     4231,
-    172201,
     312310,
     194330,
     212726,
@@ -2807,6 +2806,7 @@
     136498,
     254335,
     254334,
+    172201,
     4625,
     328666,
     392737,
@@ -36953,7 +36953,7 @@
       ],
       "release_dates": [
         {
-          "id": 449852,
+          "id": 926297,
           "date": 1659052800,
           "platform": 130,
           "y": 2022,
@@ -40995,7 +40995,7 @@
         }
       ],
       "slug": "nintendo-labo-toy-con-03-vehicle-kit",
-      "summary": "This brand-new Nintendo Labo kit contains materials to build a variety of customisable cardboard creations called Toy-Con, including a Car, a Submarine, a Plane, a Pedal, two Keys and more. Insert one of the assembled Keys into any of the vehicles to enjoy a variety of fun games and activities. Changing between vehicles while adventuring is easy – just remove the key from one and slot it into another to transform from an airplane pilot to a submarine captain.",
+      "summary": "This Nintendo Labo kit contains materials to build a variety of customisable cardboard creations called Toy-Con, including a Car, a Submarine, a Plane, a Pedal, two keys, and more. Players can insert one of the assembled keys into any vehicle to enjoy a variety of games and activities.",
       "websites": [
         {
           "id": 436274,
@@ -49895,6 +49895,216 @@
       }
     },
     {
+      "id": 115276,
+      "artworks": [
+        {
+          "id": 96010,
+          "alpha_channel": false,
+          "height": 924,
+          "image_id": "ar222y",
+          "width": 1706,
+          "artwork_type": 1
+        },
+        {
+          "id": 12952,
+          "alpha_channel": false,
+          "height": 1080,
+          "image_id": "ar9zs",
+          "width": 1920,
+          "artwork_type": 1
+        },
+        {
+          "id": 96011,
+          "alpha_channel": false,
+          "height": 920,
+          "image_id": "ar222z",
+          "width": 1214,
+          "artwork_type": 1
+        },
+        {
+          "id": 96012,
+          "alpha_channel": false,
+          "height": 662,
+          "image_id": "ar2230",
+          "width": 672,
+          "artwork_type": 1
+        }
+      ],
+      "cover": {
+        "id": 95758,
+        "image_id": "co21vy"
+      },
+      "first_release_date": 1561680000,
+      "genres": [
+        {
+          "id": 8,
+          "name": "Platform"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 369962,
+          "company": {
+            "id": 45215,
+            "name": "Nintendo EPD Production Group No. 10"
+          },
+          "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 369963,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        }
+      ],
+      "name": "Super Mario Maker 2",
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 170456,
+          "date": 1561680000,
+          "platform": 130,
+          "y": 2019,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 284038,
+          "height": 720,
+          "image_id": "sc635y",
+          "width": 1280
+        },
+        {
+          "id": 284033,
+          "height": 720,
+          "image_id": "sc635t",
+          "width": 1280
+        },
+        {
+          "id": 284031,
+          "height": 720,
+          "image_id": "sc635r",
+          "width": 1280
+        },
+        {
+          "id": 284035,
+          "height": 720,
+          "image_id": "sc635v",
+          "width": 1280
+        },
+        {
+          "id": 284037,
+          "height": 720,
+          "image_id": "sc635x",
+          "width": 1280
+        },
+        {
+          "id": 284034,
+          "height": 720,
+          "image_id": "sc635u",
+          "width": 1280
+        },
+        {
+          "id": 322409,
+          "height": 1080,
+          "image_id": "sc6wrt",
+          "width": 1920
+        },
+        {
+          "id": 322411,
+          "height": 1080,
+          "image_id": "sc6wrv",
+          "width": 1920
+        },
+        {
+          "id": 322410,
+          "height": 1080,
+          "image_id": "sc6wru",
+          "width": 1920
+        },
+        {
+          "id": 284036,
+          "height": 720,
+          "image_id": "sc635w",
+          "width": 1280
+        },
+        {
+          "id": 284030,
+          "height": 720,
+          "image_id": "sc635q",
+          "width": 1280
+        },
+        {
+          "id": 284032,
+          "height": 720,
+          "image_id": "sc635s",
+          "width": 1280
+        }
+      ],
+      "slug": "super-mario-maker-2",
+      "summary": "A side-scrolling Mario adventure that unleashes the creative potential of Super Mario Maker 2 awaits in Story Mode, which contains over 100 built-in courses. And in Course Maker, a wide range of parts, tools, and more are available so you can construct your own courses. Want coin-shooting cannons? Bowser riding on a giant Goomba? Cat Mario sliding down slopes to take out an army of baddies? Go for it! You call the shots. Pass a Joy-Con controller to a partner to build co-operatively on a single system!",
+      "websites": [
+        {
+          "id": 805211,
+          "url": "https://www.nintendo.com/games/detail/super-mario-maker-2-switch/",
+          "type": {
+            "id": 24,
+            "type": "Nintendo"
+          }
+        },
+        {
+          "id": 107982,
+          "url": "https://www.mariowiki.com/Super_Mario_Maker_2",
+          "type": {
+            "id": 2,
+            "type": "Community Wiki"
+          }
+        },
+        {
+          "id": 105880,
+          "url": "https://supermariomaker.nintendo.com/",
+          "type": {
+            "id": 1,
+            "type": "Official Website"
+          }
+        },
+        {
+          "id": 270778,
+          "url": "https://www.twitch.tv/directory/game/Super%20Mario%20Maker%202",
+          "type": {
+            "id": 6,
+            "type": "Twitch"
+          }
+        },
+        {
+          "id": 107983,
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker_2",
+          "type": {
+            "id": 3,
+            "type": "Wikipedia"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 0,
+        "type": "Main Game"
+      }
+    },
+    {
       "id": 134248,
       "cover": {
         "id": 133784,
@@ -54743,216 +54953,6 @@
       }
     },
     {
-      "id": 115276,
-      "artworks": [
-        {
-          "id": 96010,
-          "alpha_channel": false,
-          "height": 924,
-          "image_id": "ar222y",
-          "width": 1706,
-          "artwork_type": 1
-        },
-        {
-          "id": 12952,
-          "alpha_channel": false,
-          "height": 1080,
-          "image_id": "ar9zs",
-          "width": 1920,
-          "artwork_type": 1
-        },
-        {
-          "id": 96011,
-          "alpha_channel": false,
-          "height": 920,
-          "image_id": "ar222z",
-          "width": 1214,
-          "artwork_type": 1
-        },
-        {
-          "id": 96012,
-          "alpha_channel": false,
-          "height": 662,
-          "image_id": "ar2230",
-          "width": 672,
-          "artwork_type": 1
-        }
-      ],
-      "cover": {
-        "id": 95758,
-        "image_id": "co21vy"
-      },
-      "first_release_date": 1561680000,
-      "genres": [
-        {
-          "id": 8,
-          "name": "Platform"
-        }
-      ],
-      "involved_companies": [
-        {
-          "id": 369962,
-          "company": {
-            "id": 45215,
-            "name": "Nintendo EPD Production Group No. 10"
-          },
-          "developer": true,
-          "publisher": false
-        },
-        {
-          "id": 369963,
-          "company": {
-            "id": 70,
-            "name": "Nintendo"
-          },
-          "developer": false,
-          "publisher": true
-        }
-      ],
-      "name": "Super Mario Maker 2",
-      "platforms": [
-        130
-      ],
-      "release_dates": [
-        {
-          "id": 170456,
-          "date": 1561680000,
-          "platform": 130,
-          "y": 2019,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "id": 284038,
-          "height": 720,
-          "image_id": "sc635y",
-          "width": 1280
-        },
-        {
-          "id": 284033,
-          "height": 720,
-          "image_id": "sc635t",
-          "width": 1280
-        },
-        {
-          "id": 284031,
-          "height": 720,
-          "image_id": "sc635r",
-          "width": 1280
-        },
-        {
-          "id": 284035,
-          "height": 720,
-          "image_id": "sc635v",
-          "width": 1280
-        },
-        {
-          "id": 284037,
-          "height": 720,
-          "image_id": "sc635x",
-          "width": 1280
-        },
-        {
-          "id": 284034,
-          "height": 720,
-          "image_id": "sc635u",
-          "width": 1280
-        },
-        {
-          "id": 322409,
-          "height": 1080,
-          "image_id": "sc6wrt",
-          "width": 1920
-        },
-        {
-          "id": 322411,
-          "height": 1080,
-          "image_id": "sc6wrv",
-          "width": 1920
-        },
-        {
-          "id": 322410,
-          "height": 1080,
-          "image_id": "sc6wru",
-          "width": 1920
-        },
-        {
-          "id": 284036,
-          "height": 720,
-          "image_id": "sc635w",
-          "width": 1280
-        },
-        {
-          "id": 284030,
-          "height": 720,
-          "image_id": "sc635q",
-          "width": 1280
-        },
-        {
-          "id": 284032,
-          "height": 720,
-          "image_id": "sc635s",
-          "width": 1280
-        }
-      ],
-      "slug": "super-mario-maker-2",
-      "summary": "A side-scrolling Mario adventure that unleashes the creative potential of Super Mario Maker 2 awaits in Story Mode, which contains over 100 built-in courses. And in Course Maker, a wide range of parts, tools, and more are available so you can construct your own courses. Want coin-shooting cannons? Bowser riding on a giant Goomba? Cat Mario sliding down slopes to take out an army of baddies? Go for it! You call the shots. Pass a Joy-Con controller to a partner to build co-operatively on a single system!",
-      "websites": [
-        {
-          "id": 805211,
-          "url": "https://www.nintendo.com/games/detail/super-mario-maker-2-switch/",
-          "type": {
-            "id": 24,
-            "type": "Nintendo"
-          }
-        },
-        {
-          "id": 107982,
-          "url": "https://www.mariowiki.com/Super_Mario_Maker_2",
-          "type": {
-            "id": 2,
-            "type": "Community Wiki"
-          }
-        },
-        {
-          "id": 105880,
-          "url": "https://supermariomaker.nintendo.com/",
-          "type": {
-            "id": 1,
-            "type": "Official Website"
-          }
-        },
-        {
-          "id": 270778,
-          "url": "https://www.twitch.tv/directory/game/Super%20Mario%20Maker%202",
-          "type": {
-            "id": 6,
-            "type": "Twitch"
-          }
-        },
-        {
-          "id": 107983,
-          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker_2",
-          "type": {
-            "id": 3,
-            "type": "Wikipedia"
-          }
-        }
-      ],
-      "game_type": {
-        "id": 0,
-        "type": "Main Game"
-      }
-    },
-    {
       "id": 134328,
       "artworks": [
         {
@@ -56808,10 +56808,6 @@
         }
       ],
       "name": "Xenoblade Chronicles 2: Expansion Pass",
-      "parent_game": {
-        "id": 26766,
-        "name": "Xenoblade Chronicles 2"
-      },
       "platforms": [
         130
       ],
@@ -56844,8 +56840,8 @@
         }
       ],
       "game_type": {
-        "id": 2,
-        "type": "Expansion"
+        "id": 3,
+        "type": "Bundle"
       }
     },
     {
@@ -66313,6 +66309,14 @@
           "type": {
             "id": 24,
             "type": "Nintendo"
+          }
+        },
+        {
+          "id": 1169570,
+          "url": "https://discord.gg/squareenix",
+          "type": {
+            "id": 18,
+            "type": "Discord"
           }
         },
         {
@@ -81433,6 +81437,39 @@
       }
     },
     {
+      "id": 406449,
+      "first_release_date": 1658361600,
+      "name": "Mario Strikers: Battle League - Version 1.1.0",
+      "parent_game": {
+        "id": 191398,
+        "name": "Mario Strikers: Battle League"
+      },
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 928543,
+          "date": 1658361600,
+          "platform": 130,
+          "y": 2022,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "mario-strikers-battle-league-version-1-dot-1-0",
+      "game_type": {
+        "id": 14,
+        "type": "Update"
+      }
+    },
+    {
       "id": 68356,
       "artworks": [
         {
@@ -91592,98 +91629,6 @@
       }
     },
     {
-      "id": 358531,
-      "artworks": [
-        {
-          "id": 183654,
-          "alpha_channel": false,
-          "height": 1080,
-          "image_id": "ar3xpi",
-          "width": 1920,
-          "artwork_type": 1
-        }
-      ],
-      "cover": {
-        "id": 476296,
-        "image_id": "coa7ig"
-      },
-      "first_release_date": 1753920000,
-      "genres": [
-        {
-          "id": 13,
-          "name": "Simulator"
-        }
-      ],
-      "name": "Chillin' by the Fire",
-      "platforms": [
-        508
-      ],
-      "release_dates": [
-        {
-          "id": 778578,
-          "date": 1753920000,
-          "platform": 508,
-          "y": 2025,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "id": 1600516,
-          "height": 1080,
-          "image_id": "scyays",
-          "width": 1920
-        },
-        {
-          "id": 1600517,
-          "height": 1080,
-          "image_id": "scyayt",
-          "width": 1920
-        },
-        {
-          "id": 1600518,
-          "height": 1080,
-          "image_id": "scyayu",
-          "width": 1920
-        },
-        {
-          "id": 1600519,
-          "height": 1080,
-          "image_id": "scyayv",
-          "width": 1920
-        },
-        {
-          "id": 1600520,
-          "height": 1080,
-          "image_id": "scyayw",
-          "width": 1920
-        }
-      ],
-      "slug": "chillin-by-the-fire",
-      "summary": "Campfires. Humanity's oldest social network.",
-      "websites": [
-        {
-          "id": 843926,
-          "url": "https://www.nintendo.com/us/store/products/chillin-by-the-fire-switch-2/",
-          "type": {
-            "id": 24,
-            "type": "Nintendo"
-          }
-        }
-      ],
-      "game_type": {
-        "id": 0,
-        "type": "Main Game"
-      }
-    },
-    {
       "id": 368773,
       "artworks": [
         {
@@ -92215,128 +92160,6 @@
       }
     },
     {
-      "id": 388428,
-      "artworks": [
-        {
-          "id": 249868,
-          "alpha_channel": false,
-          "height": 1080,
-          "image_id": "ar5css",
-          "width": 1920,
-          "artwork_type": 1
-        }
-      ],
-      "cover": {
-        "id": 533677,
-        "image_id": "cobfsd"
-      },
-      "first_release_date": 1770768000,
-      "genres": [
-        {
-          "id": 9,
-          "name": "Puzzle"
-        },
-        {
-          "id": 31,
-          "name": "Adventure"
-        }
-      ],
-      "involved_companies": [
-        {
-          "id": 370570,
-          "company": {
-            "id": 31127,
-            "name": "Binary Haze Interactive"
-          },
-          "developer": false,
-          "publisher": true
-        },
-        {
-          "id": 370571,
-          "company": {
-            "id": 31126,
-            "name": "adglobe"
-          },
-          "developer": true,
-          "publisher": false
-        }
-      ],
-      "name": "Tokyo Scramble",
-      "platforms": [
-        508
-      ],
-      "release_dates": [
-        {
-          "id": 867713,
-          "date": 1770768000,
-          "platform": 508,
-          "y": 2026,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "id": 1757778,
-          "height": 1080,
-          "image_id": "sc11ob6",
-          "width": 1920
-        },
-        {
-          "id": 1757779,
-          "height": 1080,
-          "image_id": "sc11ob7",
-          "width": 1920
-        },
-        {
-          "id": 1757780,
-          "height": 1080,
-          "image_id": "sc11ob8",
-          "width": 1920
-        },
-        {
-          "id": 1757781,
-          "height": 1080,
-          "image_id": "sc11ob9",
-          "width": 1920
-        },
-        {
-          "id": 1757782,
-          "height": 1080,
-          "image_id": "sc11oba",
-          "width": 1920
-        },
-        {
-          "id": 1757783,
-          "height": 1080,
-          "image_id": "sc11obb",
-          "width": 1920
-        }
-      ],
-      "slug": "tokyo-scramble",
-      "summary": "In this survival puzzle action set deep below Tokyo, clear thinking and split-second decisions could mean the difference between life and death.",
-      "websites": [
-        {
-          "id": 1001354,
-          "url": "https://www.nintendo.com/us/store/products/tokyo-scramble-switch-2/",
-          "type": {
-            "id": 24,
-            "type": "Nintendo"
-          }
-        }
-      ],
-      "game_type": {
-        "id": 0,
-        "type": "Main Game"
-      }
-    },
-    {
       "id": 388431,
       "artworks": [
         {
@@ -92668,143 +92491,6 @@
       "game_type": {
         "id": 8,
         "type": "Remake"
-      }
-    },
-    {
-      "id": 403828,
-      "artworks": [
-        {
-          "id": 322525,
-          "alpha_channel": false,
-          "height": 1080,
-          "image_id": "ar6wv1",
-          "width": 1920,
-          "artwork_type": 3
-        },
-        {
-          "id": 322922,
-          "alpha_channel": false,
-          "height": 2160,
-          "image_id": "ar6x62",
-          "width": 3840,
-          "artwork_type": 15
-        }
-      ],
-      "cover": {
-        "id": 617961,
-        "image_id": "cod8tl"
-      },
-      "first_release_date": 1792627200,
-      "genres": [
-        {
-          "id": 31,
-          "name": "Adventure"
-        }
-      ],
-      "involved_companies": [
-        {
-          "id": 418858,
-          "company": {
-            "id": 29636,
-            "name": "Atlantis Studio"
-          },
-          "developer": true,
-          "publisher": true
-        }
-      ],
-      "name": "Beyond the Dark: Nightwatch",
-      "platforms": [
-        508
-      ],
-      "release_dates": [
-        {
-          "id": 975451,
-          "date": 1792627200,
-          "platform": 508,
-          "y": 2026,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "id": 1941107,
-          "height": 936,
-          "image_id": "sc15lrn",
-          "width": 1926
-        },
-        {
-          "id": 1941108,
-          "height": 930,
-          "image_id": "sc15lro",
-          "width": 1926
-        },
-        {
-          "id": 1941109,
-          "height": 934,
-          "image_id": "sc15lrp",
-          "width": 1925
-        },
-        {
-          "id": 1941110,
-          "height": 1080,
-          "image_id": "sc15lrq",
-          "width": 1920
-        }
-      ],
-      "slug": "beyond-the-dark-nightwatch",
-      "summary": "Beyond the Dark: Nightwatch is an asymmetrical cooperative horror game where one player explores a mysterious house in first-person while being hunted by the Gloam, while the other observes through security cameras and guides them. Survival depends entirely on communication and trust between players who see the world from completely different perspectives.",
-      "websites": [
-        {
-          "id": 1146492,
-          "url": "https://beyondthedark.com/",
-          "type": {
-            "id": 1,
-            "type": "Official Website"
-          }
-        },
-        {
-          "id": 1146494,
-          "url": "https://x.com/BeyondtheDarknw",
-          "type": {
-            "id": 5,
-            "type": "Twitter"
-          }
-        },
-        {
-          "id": 1146495,
-          "url": "https://www.instagram.com/beyondthedark.game",
-          "type": {
-            "id": 8,
-            "type": "Instagram"
-          }
-        },
-        {
-          "id": 1146496,
-          "url": "https://www.youtube.com/@AtlantisStudioFr",
-          "type": {
-            "id": 9,
-            "type": "YouTube"
-          }
-        },
-        {
-          "id": 1146497,
-          "url": "https://discord.gg/adWuzHkBX8",
-          "type": {
-            "id": 18,
-            "type": "Discord"
-          }
-        }
-      ],
-      "game_type": {
-        "id": 0,
-        "type": "Main Game"
       }
     },
     {
