@@ -657,19 +657,19 @@
     "igdb:417169": {
       "slug": "pikmin-4-nintendo-switch-2-edition-dandori-academy",
       "url": "https://www.metacritic.com/game/pikmin-4-nintendo-switch-2-edition-plus-dandori/",
-      "checkedAt": "2026-12-01T20:59:19.156Z",
+      "checkedAt": "2026-12-05T11:54:22.278Z",
       "status": "ok",
       "name": "Pikmin 4: Nintendo Switch 2 Edition + Dandori Academy",
       "platform": "nintendo-switch-2",
       "critic": 83,
-      "criticCount": 39,
-      "user": 6.5,
-      "userCount": 232
+      "criticCount": 41,
+      "user": 6.6,
+      "userCount": 236
     },
     "igdb:405448": {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "url": "https://www.metacritic.com/game/xenoblade-chronicles-3/",
-      "checkedAt": "2026-12-04T04:13:52.527Z",
+      "checkedAt": "2026-12-05T11:54:12.962Z",
       "status": "ok",
       "matchedTitle": "Xenoblade Chronicles 3",
       "inheritedFrom": "xenoblade-chronicles-3",
@@ -678,7 +678,7 @@
       "critic": null,
       "criticCount": null,
       "user": 8.8,
-      "userCount": 1956,
+      "userCount": 1961,
       "criticTbd": true
     }
   }

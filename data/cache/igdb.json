@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T04:13:10.418Z",
+  "fetchedAt": "2026-12-05T11:53:15.673Z",
   "firstPartyIds": [
     164,
     408,
@@ -417,7 +417,6 @@
     77127,
     84835,
     22982,
-    20201,
     73017,
     84883,
     84385,
@@ -2935,6 +2934,7 @@
     388804,
     306198,
     317934,
+    20201,
     245690,
     388800,
     388799,
@@ -2972,14 +2972,17 @@
     165121,
     67620,
     68029,
+    423536,
     423537,
     423538,
     423780,
     424071,
     421954,
     2485,
+    424846,
     2135,
     405460,
+    427423,
     187969,
     430023,
     51187
@@ -8042,6 +8045,14 @@
           }
         },
         {
+          "id": 1170263,
+          "url": "https://discord.gg/squareenix",
+          "type": {
+            "id": 18,
+            "type": "Discord"
+          }
+        },
+        {
           "id": 1137645,
           "url": "https://www.square-enix-games.com/en_US/games/octopath-traveler",
           "type": {
@@ -11108,30 +11119,6 @@
           "width": 1326
         },
         {
-          "id": 354891,
-          "height": 708,
-          "image_id": "sc7lu3",
-          "width": 1347
-        },
-        {
-          "id": 354892,
-          "height": 679,
-          "image_id": "sc7lu4",
-          "width": 1200
-        },
-        {
-          "id": 354890,
-          "height": 708,
-          "image_id": "sc7lu2",
-          "width": 1336
-        },
-        {
-          "id": 354894,
-          "height": 661,
-          "image_id": "sc7lu6",
-          "width": 1250
-        },
-        {
           "id": 354895,
           "height": 661,
           "image_id": "sc7lu7",
@@ -11160,6 +11147,30 @@
           "height": 752,
           "image_id": "sc7lu8",
           "width": 1415
+        },
+        {
+          "id": 354891,
+          "height": 708,
+          "image_id": "sc7lu3",
+          "width": 1347
+        },
+        {
+          "id": 354892,
+          "height": 679,
+          "image_id": "sc7lu4",
+          "width": 1200
+        },
+        {
+          "id": 354890,
+          "height": 708,
+          "image_id": "sc7lu2",
+          "width": 1336
+        },
+        {
+          "id": 354894,
+          "height": 661,
+          "image_id": "sc7lu6",
+          "width": 1250
         }
       ],
       "slug": "super-smash-bros-ultimate-fighters-pass",
@@ -16622,9 +16633,15 @@
           "width": 1920
         },
         {
-          "id": 380544,
+          "id": 432568,
+          "height": 1031,
+          "image_id": "sc99rs",
+          "width": 1841
+        },
+        {
+          "id": 380543,
           "height": 1080,
-          "image_id": "sc85mo",
+          "image_id": "sc85mn",
           "width": 1920
         },
         {
@@ -16634,10 +16651,22 @@
           "width": 1920
         },
         {
+          "id": 380544,
+          "height": 1080,
+          "image_id": "sc85mo",
+          "width": 1920
+        },
+        {
           "id": 380546,
           "height": 1080,
           "image_id": "sc85mq",
           "width": 1920
+        },
+        {
+          "id": 432569,
+          "height": 1036,
+          "image_id": "sc99rt",
+          "width": 1842
         },
         {
           "id": 380541,
@@ -16649,12 +16678,6 @@
           "id": 380542,
           "height": 1080,
           "image_id": "sc85mm",
-          "width": 1920
-        },
-        {
-          "id": 380543,
-          "height": 1080,
-          "image_id": "sc85mn",
           "width": 1920
         },
         {
@@ -16673,18 +16696,6 @@
           "id": 432567,
           "height": 1036,
           "image_id": "sc99rr",
-          "width": 1842
-        },
-        {
-          "id": 432568,
-          "height": 1031,
-          "image_id": "sc99rs",
-          "width": 1841
-        },
-        {
-          "id": 432569,
-          "height": 1036,
-          "image_id": "sc99rt",
           "width": 1842
         }
       ],
@@ -18171,6 +18182,20 @@
             "id": 8,
             "region": "worldwide"
           }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 2001399,
+          "height": 1080,
+          "image_id": "sc16waf",
+          "width": 1920
+        },
+        {
+          "id": 2001400,
+          "height": 720,
+          "image_id": "sc16wag",
+          "width": 1280
         }
       ],
       "slug": "tetris-99-big-block-dlc",
@@ -22836,15 +22861,15 @@
       ],
       "screenshots": [
         {
-          "id": 642457,
-          "height": 563,
-          "image_id": "scdrq1",
-          "width": 1000
-        },
-        {
           "id": 642458,
           "height": 563,
           "image_id": "scdrq2",
+          "width": 1000
+        },
+        {
+          "id": 642457,
+          "height": 563,
+          "image_id": "scdrq1",
           "width": 1000
         },
         {
@@ -24874,9 +24899,27 @@
           "width": 1920
         },
         {
+          "id": 151033,
+          "height": 1080,
+          "image_id": "govi6daagsrye0uiaop6",
+          "width": 1920
+        },
+        {
+          "id": 151029,
+          "height": 1080,
+          "image_id": "nzayk0hirwqkzzpajf5f",
+          "width": 1920
+        },
+        {
           "id": 151028,
           "height": 1080,
           "image_id": "cvgovhr8e2zdllvemrac",
+          "width": 1920
+        },
+        {
+          "id": 151027,
+          "height": 1080,
+          "image_id": "kssvqmudffrdvlsowb1m",
           "width": 1920
         },
         {
@@ -24901,24 +24944,6 @@
           "id": 151026,
           "height": 1080,
           "image_id": "so1kehfhxzxwwjjlzep7",
-          "width": 1920
-        },
-        {
-          "id": 151029,
-          "height": 1080,
-          "image_id": "nzayk0hirwqkzzpajf5f",
-          "width": 1920
-        },
-        {
-          "id": 151033,
-          "height": 1080,
-          "image_id": "govi6daagsrye0uiaop6",
-          "width": 1920
-        },
-        {
-          "id": 151027,
-          "height": 1080,
-          "image_id": "kssvqmudffrdvlsowb1m",
           "width": 1920
         }
       ],
@@ -32581,6 +32606,18 @@
       ],
       "screenshots": [
         {
+          "id": 882634,
+          "height": 720,
+          "image_id": "scix1m",
+          "width": 1280
+        },
+        {
+          "id": 882632,
+          "height": 720,
+          "image_id": "scix1k",
+          "width": 1280
+        },
+        {
           "id": 882631,
           "height": 720,
           "image_id": "scix1j",
@@ -32593,21 +32630,9 @@
           "width": 1280
         },
         {
-          "id": 882634,
-          "height": 720,
-          "image_id": "scix1m",
-          "width": 1280
-        },
-        {
           "id": 882633,
           "height": 720,
           "image_id": "scix1l",
-          "width": 1280
-        },
-        {
-          "id": 882632,
-          "height": 720,
-          "image_id": "scix1k",
           "width": 1280
         }
       ],
@@ -32632,8 +32657,8 @@
         }
       ],
       "game_type": {
-        "id": 10,
-        "type": "Expanded Game"
+        "id": 8,
+        "type": "Remake"
       }
     },
     {
@@ -32964,12 +32989,12 @@
       "id": 228528,
       "artworks": [
         {
-          "id": 96529,
+          "id": 331324,
           "alpha_channel": false,
           "height": 1080,
-          "image_id": "ar22hd",
+          "image_id": "ar73ng",
           "width": 1920,
-          "artwork_type": 1
+          "artwork_type": 3
         },
         {
           "id": 212644,
@@ -38100,6 +38125,110 @@
       }
     },
     {
+      "id": 237933,
+      "artworks": [
+        {
+          "id": 101659,
+          "alpha_channel": false,
+          "height": 1080,
+          "image_id": "ar26fv",
+          "width": 1920,
+          "artwork_type": 1
+        }
+      ],
+      "cover": {
+        "id": 372889,
+        "image_id": "co7zq1"
+      },
+      "first_release_date": 1515628800,
+      "genres": [
+        {
+          "id": 4,
+          "name": "Fighting"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 228831,
+          "company": {
+            "id": 248,
+            "name": "Bandai Namco Entertainment"
+          },
+          "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 228832,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        }
+      ],
+      "name": "Pokkén Tournament DX: Battle Pack",
+      "parent_game": {
+        "id": 36794,
+        "name": "Pokkén Tournament DX"
+      },
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 452224,
+          "date": 1515628800,
+          "platform": 130,
+          "y": 2018,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 1126091,
+          "height": 480,
+          "image_id": "sco4wb",
+          "width": 854
+        },
+        {
+          "id": 1126092,
+          "height": 480,
+          "image_id": "sco4wc",
+          "width": 854
+        },
+        {
+          "id": 1126093,
+          "height": 480,
+          "image_id": "sco4wd",
+          "width": 854
+        }
+      ],
+      "slug": "pokken-tournament-dx-battle-pack",
+      "summary": "This first downloadable content gives you access to two different waves of content:\n\n- Wave 1\nAegislash (Pokémon)\nMimikyu & Mega Rayquaza (Support)\nClothing\n\n- Wave 2\nBlastoise (Pokémon)\nMew & Celebi (Support)\nClothing",
+      "websites": [
+        {
+          "id": 783965,
+          "url": "https://www.nintendo.com/store/products/pokken-tournament-dx-battle-pack-70070000001021-switch/",
+          "type": {
+            "id": 24,
+            "type": "Nintendo"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 13,
+        "type": "Pack / Addon"
+      }
+    },
+    {
       "id": 240024,
       "cover": {
         "id": 289886,
@@ -41084,6 +41213,33 @@
           },
           "developer": true,
           "publisher": false
+        },
+        {
+          "id": 430221,
+          "company": {
+            "id": 4103,
+            "name": "SRD Co., Ltd."
+          },
+          "developer": false,
+          "publisher": false
+        },
+        {
+          "id": 430223,
+          "company": {
+            "id": 2910,
+            "name": "1-UP Studio"
+          },
+          "developer": false,
+          "publisher": false
+        },
+        {
+          "id": 430222,
+          "company": {
+            "id": 1119,
+            "name": "Monolith Soft"
+          },
+          "developer": false,
+          "publisher": false
         }
       ],
       "name": "Animal Crossing: New Horizons",
@@ -42457,110 +42613,6 @@
       "game_type": {
         "id": 0,
         "type": "Main Game"
-      }
-    },
-    {
-      "id": 237933,
-      "artworks": [
-        {
-          "id": 101659,
-          "alpha_channel": false,
-          "height": 1080,
-          "image_id": "ar26fv",
-          "width": 1920,
-          "artwork_type": 1
-        }
-      ],
-      "cover": {
-        "id": 372889,
-        "image_id": "co7zq1"
-      },
-      "first_release_date": 1515628800,
-      "genres": [
-        {
-          "id": 4,
-          "name": "Fighting"
-        }
-      ],
-      "involved_companies": [
-        {
-          "id": 228831,
-          "company": {
-            "id": 248,
-            "name": "Bandai Namco Entertainment"
-          },
-          "developer": true,
-          "publisher": false
-        },
-        {
-          "id": 228832,
-          "company": {
-            "id": 70,
-            "name": "Nintendo"
-          },
-          "developer": false,
-          "publisher": true
-        }
-      ],
-      "name": "Pokkén Tournament DX: Battle Pack",
-      "parent_game": {
-        "id": 36794,
-        "name": "Pokkén Tournament DX"
-      },
-      "platforms": [
-        130
-      ],
-      "release_dates": [
-        {
-          "id": 452224,
-          "date": 1515628800,
-          "platform": 130,
-          "y": 2018,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "id": 1126091,
-          "height": 480,
-          "image_id": "sco4wb",
-          "width": 854
-        },
-        {
-          "id": 1126092,
-          "height": 480,
-          "image_id": "sco4wc",
-          "width": 854
-        },
-        {
-          "id": 1126093,
-          "height": 480,
-          "image_id": "sco4wd",
-          "width": 854
-        }
-      ],
-      "slug": "pokken-tournament-dx-battle-pack",
-      "summary": "This first downloadable content gives you access to two different waves of content:\n\n- Wave 1\nAegislash (Pokémon)\nMimikyu & Mega Rayquaza (Support)\nClothing\n\n- Wave 2\nBlastoise (Pokémon)\nMew & Celebi (Support)\nClothing",
-      "websites": [
-        {
-          "id": 783965,
-          "url": "https://www.nintendo.com/store/products/pokken-tournament-dx-battle-pack-70070000001021-switch/",
-          "type": {
-            "id": 24,
-            "type": "Nintendo"
-          }
-        }
-      ],
-      "game_type": {
-        "id": 13,
-        "type": "Pack / Addon"
       }
     },
     {
@@ -50478,6 +50530,144 @@
       }
     },
     {
+      "id": 230105,
+      "artworks": [
+        {
+          "id": 96017,
+          "alpha_channel": false,
+          "height": 450,
+          "image_id": "ar2235",
+          "width": 800,
+          "artwork_type": 1
+        },
+        {
+          "id": 187571,
+          "alpha_channel": false,
+          "height": 600,
+          "image_id": "ar40qb",
+          "width": 1200,
+          "artwork_type": 3
+        }
+      ],
+      "cover": {
+        "id": 479814,
+        "image_id": "coaa86"
+      },
+      "first_release_date": 1587513600,
+      "genres": [
+        {
+          "id": 8,
+          "name": "Platform"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 369964,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        },
+        {
+          "id": 369965,
+          "company": {
+            "id": 45215,
+            "name": "Nintendo EPD Production Group No. 10"
+          },
+          "developer": true,
+          "publisher": false
+        }
+      ],
+      "name": "Super Mario Maker 2: World Maker Update",
+      "parent_game": {
+        "id": 115276,
+        "name": "Super Mario Maker 2"
+      },
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 435245,
+          "date": 1587513600,
+          "platform": 130,
+          "y": 2020,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 952452,
+          "height": 450,
+          "image_id": "sckex0",
+          "width": 800
+        },
+        {
+          "id": 952453,
+          "height": 450,
+          "image_id": "sckex1",
+          "width": 800
+        },
+        {
+          "id": 952448,
+          "height": 415,
+          "image_id": "sckeww",
+          "width": 739
+        },
+        {
+          "id": 952449,
+          "height": 415,
+          "image_id": "sckewx",
+          "width": 739
+        },
+        {
+          "id": 952450,
+          "height": 450,
+          "image_id": "sckewy",
+          "width": 800
+        },
+        {
+          "id": 952451,
+          "height": 450,
+          "image_id": "sckewz",
+          "width": 800
+        }
+      ],
+      "slug": "super-mario-maker-2-world-maker-update",
+      "summary": "Version 3.0.0 of Super Mario Maker 2.\n\nChanges:\n\nAdds a new set of Style Power-ups (SMB2 Mushroom, Frog Suit, Power Balloon, Super Acorn), Boomerang Flower, Cannon Box, Propeller Box, Red POW Box, Goomba Mask, Bullet Bill Mask, Mechakoopa, Larry, Iggy, Wendy, Lemmy, Roy, Morton, Ludwig, Cursed Key, and ON/OFF Trampoline.\nAdds World Maker and Super Worlds.\nAdded a new opening animation.\nAdds new Tags.\nPlayers wearing a Dry Bones Shell stuck inside blocks can no longer jump out of the shell.",
+      "websites": [
+        {
+          "id": 515419,
+          "url": "https://supermariomaker2.fandom.com/wiki/Version_History",
+          "type": {
+            "id": 2,
+            "type": "Community Wiki"
+          }
+        },
+        {
+          "id": 515525,
+          "url": "https://supermariomaker.nintendo.com/news/super-mario-maker-2-april-2020-update",
+          "type": {
+            "id": 1,
+            "type": "Official Website"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 14,
+        "type": "Update"
+      }
+    },
+    {
       "id": 237938,
       "artworks": [
         {
@@ -54845,10 +55035,10 @@
       ],
       "release_dates": [
         {
-          "id": 154499,
-          "date": 1536883200,
-          "platform": 130,
-          "y": 2018,
+          "id": 944349,
+          "date": 1785369600,
+          "platform": 508,
+          "y": 2026,
           "date_format": {
             "id": 0,
             "format": "YYYYMMDD"
@@ -54859,10 +55049,10 @@
           }
         },
         {
-          "id": 944349,
-          "date": 1785369600,
-          "platform": 508,
-          "y": 2026,
+          "id": 982764,
+          "date": 1536883200,
+          "platform": 130,
+          "y": 2018,
           "date_format": {
             "id": 0,
             "format": "YYYYMMDD"
@@ -55540,144 +55730,6 @@
           "type": {
             "id": 2,
             "type": "Community Wiki"
-          }
-        }
-      ],
-      "game_type": {
-        "id": 14,
-        "type": "Update"
-      }
-    },
-    {
-      "id": 230105,
-      "artworks": [
-        {
-          "id": 96017,
-          "alpha_channel": false,
-          "height": 450,
-          "image_id": "ar2235",
-          "width": 800,
-          "artwork_type": 1
-        },
-        {
-          "id": 187571,
-          "alpha_channel": false,
-          "height": 600,
-          "image_id": "ar40qb",
-          "width": 1200,
-          "artwork_type": 3
-        }
-      ],
-      "cover": {
-        "id": 479814,
-        "image_id": "coaa86"
-      },
-      "first_release_date": 1587513600,
-      "genres": [
-        {
-          "id": 8,
-          "name": "Platform"
-        }
-      ],
-      "involved_companies": [
-        {
-          "id": 369964,
-          "company": {
-            "id": 70,
-            "name": "Nintendo"
-          },
-          "developer": false,
-          "publisher": true
-        },
-        {
-          "id": 369965,
-          "company": {
-            "id": 45215,
-            "name": "Nintendo EPD Production Group No. 10"
-          },
-          "developer": true,
-          "publisher": false
-        }
-      ],
-      "name": "Super Mario Maker 2: World Maker Update",
-      "parent_game": {
-        "id": 115276,
-        "name": "Super Mario Maker 2"
-      },
-      "platforms": [
-        130
-      ],
-      "release_dates": [
-        {
-          "id": 435245,
-          "date": 1587513600,
-          "platform": 130,
-          "y": 2020,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "id": 952452,
-          "height": 450,
-          "image_id": "sckex0",
-          "width": 800
-        },
-        {
-          "id": 952453,
-          "height": 450,
-          "image_id": "sckex1",
-          "width": 800
-        },
-        {
-          "id": 952448,
-          "height": 415,
-          "image_id": "sckeww",
-          "width": 739
-        },
-        {
-          "id": 952449,
-          "height": 415,
-          "image_id": "sckewx",
-          "width": 739
-        },
-        {
-          "id": 952450,
-          "height": 450,
-          "image_id": "sckewy",
-          "width": 800
-        },
-        {
-          "id": 952451,
-          "height": 450,
-          "image_id": "sckewz",
-          "width": 800
-        }
-      ],
-      "slug": "super-mario-maker-2-world-maker-update",
-      "summary": "Version 3.0.0 of Super Mario Maker 2.\n\nChanges:\n\nAdds a new set of Style Power-ups (SMB2 Mushroom, Frog Suit, Power Balloon, Super Acorn), Boomerang Flower, Cannon Box, Propeller Box, Red POW Box, Goomba Mask, Bullet Bill Mask, Mechakoopa, Larry, Iggy, Wendy, Lemmy, Roy, Morton, Ludwig, Cursed Key, and ON/OFF Trampoline.\nAdds World Maker and Super Worlds.\nAdded a new opening animation.\nAdds new Tags.\nPlayers wearing a Dry Bones Shell stuck inside blocks can no longer jump out of the shell.",
-      "websites": [
-        {
-          "id": 515419,
-          "url": "https://supermariomaker2.fandom.com/wiki/Version_History",
-          "type": {
-            "id": 2,
-            "type": "Community Wiki"
-          }
-        },
-        {
-          "id": 515525,
-          "url": "https://supermariomaker.nintendo.com/news/super-mario-maker-2-april-2020-update",
-          "type": {
-            "id": 1,
-            "type": "Official Website"
           }
         }
       ],
@@ -63537,6 +63589,42 @@
       ],
       "screenshots": [
         {
+          "id": 2009459,
+          "height": 1080,
+          "image_id": "sc172ib",
+          "width": 1920
+        },
+        {
+          "id": 2009464,
+          "height": 1080,
+          "image_id": "sc172ig",
+          "width": 1920
+        },
+        {
+          "id": 2009458,
+          "height": 1080,
+          "image_id": "sc172ia",
+          "width": 1920
+        },
+        {
+          "id": 2009460,
+          "height": 1080,
+          "image_id": "sc172ic",
+          "width": 1920
+        },
+        {
+          "id": 2009461,
+          "height": 1080,
+          "image_id": "sc172id",
+          "width": 1920
+        },
+        {
+          "id": 2009463,
+          "height": 1080,
+          "image_id": "sc172if",
+          "width": 1920
+        },
+        {
           "id": 2005832,
           "height": 1080,
           "image_id": "sc16zpk",
@@ -63555,22 +63643,10 @@
           "width": 1920
         },
         {
-          "id": 1918442,
-          "height": 513,
-          "image_id": "sc154a2",
-          "width": 912
-        },
-        {
           "id": 1918445,
           "height": 1440,
           "image_id": "sc154a5",
           "width": 2560
-        },
-        {
-          "id": 1918446,
-          "height": 661,
-          "image_id": "sc154a6",
-          "width": 1181
         },
         {
           "id": 1918443,
@@ -67717,6 +67793,14 @@
             "id": 6,
             "type": "Twitch"
           }
+        },
+        {
+          "id": 1098126,
+          "url": "https://discord.gg/monsterhunter",
+          "type": {
+            "id": 18,
+            "type": "Discord"
+          }
         }
       ],
       "game_type": {
@@ -69119,6 +69203,14 @@
           "type": {
             "id": 2,
             "type": "Community Wiki"
+          }
+        },
+        {
+          "id": 1170225,
+          "url": "https://discord.gg/squareenix",
+          "type": {
+            "id": 18,
+            "type": "Discord"
           }
         }
       ],
@@ -75760,6 +75852,50 @@
         {
           "id": 1030677,
           "url": "https://gamebanana.com/wips/98913",
+          "type": {
+            "id": 1,
+            "type": "Official Website"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 5,
+        "type": "Mod"
+      }
+    },
+    {
+      "id": 410408,
+      "first_release_date": 1773792000,
+      "name": "Pokémon Let's Go: Peerless Pikachu & Exquisite Eevee Plus",
+      "parent_game": {
+        "id": 102873,
+        "name": "Pokémon: Let's Go, Eevee!"
+      },
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 942974,
+          "date": 1773792000,
+          "platform": 130,
+          "y": 2026,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "pokemon-lets-go-peerless-pikachu-and-exquisite-eevee-plus",
+      "summary": "Pokémon Let's Go: Peerless Pikachu & Exquisite Eevee Plus is a gameplay overhaul mod for Pokémon: Let's Go, Pikachu! and Pokémon: Let's Go, Eevee! It reworks trainer battles, wild encounters, boss difficulty, Pokémon stats and typings, evolution requirements, available moves, TMs, and shop inventories.",
+      "websites": [
+        {
+          "id": 1085787,
+          "url": "https://gamebanana.com/mods/661332",
           "type": {
             "id": 1,
             "type": "Official Website"
@@ -83321,7 +83457,7 @@
         }
       ],
       "slug": "story-of-seasons-friends-of-mineral-town",
-      "summary": "A remake combining the content of the Game Boy Advance games, Harvest Moon: Friends of Mineral Town and Harvest Moon: More Friends of Mineral Town, for the Nintendo Switch.\n\nThe series' international name was changed to Story of Seasons due to Natsume keeping the rights to the Harvest Moon title when Marvelous began publishing through their own companies, XSEED Games, instead.",
+      "summary": "Your farming life begins in Mineral Town, a charming village surrounded by nature. You've returned after many years to restore your late grandfather's farm to its former glory. Care for crops, livestock, and more as your very own story of seasons unfolds.",
       "websites": [
         {
           "id": 781089,
@@ -91054,6 +91190,40 @@
       "slug": "fire-emblem-warriors-limited-edition",
       "summary": "The extra edition released in Europe for the Nintendo Switch.\n\nThe character cards in this set have a different background art than the Special Edition and the 3-disc soundtrack doesn't have character images on them.\nAlso doesn't included the small reversible poster included in the Special Edition.",
       "version_parent": 26769,
+      "game_type": {
+        "id": 0,
+        "type": "Main Game"
+      }
+    },
+    {
+      "id": 134158,
+      "cover": {
+        "id": 119730,
+        "image_id": "co2kdu"
+      },
+      "first_release_date": 1561680000,
+      "name": "Super Mario Maker 2: Limited Edition",
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 999437,
+          "date": 1561680000,
+          "platform": 130,
+          "y": 2019,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "super-mario-maker-2-limited-edition",
+      "version_parent": 115276,
       "game_type": {
         "id": 0,
         "type": "Main Game"

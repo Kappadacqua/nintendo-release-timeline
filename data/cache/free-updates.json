@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T04:13:07.062Z",
+  "fetchedAt": "2026-12-05T11:53:12.425Z",
   "matches": {
     "ARMS": 26759,
     "Animal Crossing: New Horizons": 109462,
@@ -322,6 +322,33 @@
             "name": "Nintendo EPD Production Group No. 5"
           },
           "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 430221,
+          "company": {
+            "id": 4103,
+            "name": "SRD Co., Ltd."
+          },
+          "developer": false,
+          "publisher": false
+        },
+        {
+          "id": 430223,
+          "company": {
+            "id": 2910,
+            "name": "1-UP Studio"
+          },
+          "developer": false,
+          "publisher": false
+        },
+        {
+          "id": 430222,
+          "company": {
+            "id": 1119,
+            "name": "Monolith Soft"
+          },
+          "developer": false,
           "publisher": false
         }
       ],
@@ -1048,9 +1075,15 @@
           "width": 1920
         },
         {
-          "id": 380544,
+          "id": 432568,
+          "height": 1031,
+          "image_id": "sc99rs",
+          "width": 1841
+        },
+        {
+          "id": 380543,
           "height": 1080,
-          "image_id": "sc85mo",
+          "image_id": "sc85mn",
           "width": 1920
         },
         {
@@ -1060,10 +1093,22 @@
           "width": 1920
         },
         {
+          "id": 380544,
+          "height": 1080,
+          "image_id": "sc85mo",
+          "width": 1920
+        },
+        {
           "id": 380546,
           "height": 1080,
           "image_id": "sc85mq",
           "width": 1920
+        },
+        {
+          "id": 432569,
+          "height": 1036,
+          "image_id": "sc99rt",
+          "width": 1842
         },
         {
           "id": 380541,
@@ -1075,12 +1120,6 @@
           "id": 380542,
           "height": 1080,
           "image_id": "sc85mm",
-          "width": 1920
-        },
-        {
-          "id": 380543,
-          "height": 1080,
-          "image_id": "sc85mn",
           "width": 1920
         },
         {
@@ -1099,18 +1138,6 @@
           "id": 432567,
           "height": 1036,
           "image_id": "sc99rr",
-          "width": 1842
-        },
-        {
-          "id": 432568,
-          "height": 1031,
-          "image_id": "sc99rs",
-          "width": 1841
-        },
-        {
-          "id": 432569,
-          "height": 1036,
-          "image_id": "sc99rt",
           "width": 1842
         }
       ],

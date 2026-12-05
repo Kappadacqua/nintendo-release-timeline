@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:14:03.661Z",
+  "generatedAt": "2026-12-05T11:54:25.432Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3565,24 +3565,24 @@
       "scores": {
         "critic": {
           "opencritic": {
-            "value": 83,
+            "value": 84,
             "scale": 100,
-            "normalized": 83,
-            "count": 15
+            "normalized": 84,
+            "count": 16
           },
           "metacritic": {
             "value": 83,
             "scale": 100,
             "normalized": 83,
-            "count": 39
+            "count": 41
           }
         },
         "user": {
           "metacritic": {
-            "value": 6.5,
+            "value": 6.6,
             "scale": 10,
-            "normalized": 65,
-            "count": 232
+            "normalized": 66,
+            "count": 236
           },
           "backloggd": null
         }
@@ -3622,6 +3622,10 @@
           {
             "date": "2026-11-18",
             "normalized": 83
+          },
+          {
+            "date": "2026-12-05",
+            "normalized": 84
           }
         ],
         "metacritic": [
@@ -3674,6 +3678,10 @@
           {
             "date": "2026-11-28",
             "normalized": 65
+          },
+          {
+            "date": "2026-12-05",
+            "normalized": 66
           }
         ]
       }
@@ -3716,7 +3724,7 @@
             "value": 8.8,
             "scale": 10,
             "normalized": 88,
-            "count": 1956,
+            "count": 1961,
             "inheritedFrom": "xenoblade-chronicles-3"
           },
           "backloggd": null
@@ -3911,7 +3919,7 @@
       "title": "Kirby and the World Beyond",
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codtn3.jpg",
       "summary": "Get ready to freely explore the World Beyond using Copy Abilities in Kirby and the World Beyond, the latest 3D Kirby adventure, coming to Nintendo Switch 2 in spring 2027!",
-      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc16zpk.jpg",
+      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc172ib.jpg",
       "developer": "HAL Laboratory",
       "genres": [
         "Platform",
