@@ -3,14 +3,14 @@
     "igdb:366896": {
       "slug": "fire-emblem-fortunes-weave",
       "url": "https://www.metacritic.com/game/fire-emblem-fortunes-weave/",
-      "checkedAt": "2026-11-29T11:53:41.793Z",
+      "checkedAt": "2026-12-06T11:51:04.584Z",
       "status": "ok",
       "name": "Fire Emblem: Fortune's Weave",
       "platform": "nintendo-switch-2",
       "critic": 89,
-      "criticCount": 115,
+      "criticCount": 116,
       "user": 8.5,
-      "userCount": 1325
+      "userCount": 1302
     },
     "igdb:381237": {
       "slug": "orbitals",
@@ -669,7 +669,7 @@
     "igdb:405448": {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "url": "https://www.metacritic.com/game/xenoblade-chronicles-3/",
-      "checkedAt": "2026-12-05T11:54:12.962Z",
+      "checkedAt": "2026-12-06T11:50:54.773Z",
       "status": "ok",
       "matchedTitle": "Xenoblade Chronicles 3",
       "inheritedFrom": "xenoblade-chronicles-3",
@@ -678,7 +678,7 @@
       "critic": null,
       "criticCount": null,
       "user": 8.8,
-      "userCount": 1961,
+      "userCount": 1964,
       "criticTbd": true
     }
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:54:25.432Z",
+  "generatedAt": "2026-12-06T11:51:10.590Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3175,7 +3175,7 @@
             "value": 89,
             "scale": 100,
             "normalized": 89,
-            "count": 115
+            "count": 116
           }
         },
         "user": {
@@ -3183,7 +3183,7 @@
             "value": 8.5,
             "scale": 10,
             "normalized": 85,
-            "count": 1325
+            "count": 1302
           },
           "backloggd": null
         }
@@ -3724,7 +3724,7 @@
             "value": 8.8,
             "scale": 10,
             "normalized": 88,
-            "count": 1961,
+            "count": 1964,
             "inheritedFrom": "xenoblade-chronicles-3"
           },
           "backloggd": null
