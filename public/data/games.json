@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:51:10.590Z",
+  "generatedAt": "2026-12-07T13:18:33.512Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3389,10 +3389,10 @@
         },
         "user": {
           "metacritic": {
-            "value": 8.2,
+            "value": 8.3,
             "scale": 10,
-            "normalized": 82,
-            "count": 368
+            "normalized": 83,
+            "count": 342
           },
           "backloggd": null
         }
@@ -3444,6 +3444,10 @@
           {
             "date": "2026-11-23",
             "normalized": 82
+          },
+          {
+            "date": "2026-12-07",
+            "normalized": 83
           }
         ]
       }
@@ -3476,21 +3480,21 @@
             "value": 96,
             "scale": 100,
             "normalized": 96,
-            "count": 58
+            "count": 64
           },
           "metacritic": {
             "value": 95,
             "scale": 100,
             "normalized": 95,
-            "count": 140
+            "count": 148
           }
         },
         "user": {
           "metacritic": {
-            "value": 8.3,
+            "value": 9.1,
             "scale": 10,
-            "normalized": 83,
-            "count": 52005
+            "normalized": 91,
+            "count": 40167
           },
           "backloggd": null
         }
@@ -3536,6 +3540,10 @@
           {
             "date": "2026-11-24",
             "normalized": 83
+          },
+          {
+            "date": "2026-12-07",
+            "normalized": 91
           }
         ]
       }
@@ -3724,7 +3732,7 @@
             "value": 8.8,
             "scale": 10,
             "normalized": 88,
-            "count": 1964,
+            "count": 1965,
             "inheritedFrom": "xenoblade-chronicles-3"
           },
           "backloggd": null
@@ -3773,6 +3781,8 @@
       },
       "links": {
         "backloggd": "https://backloggd.com/games/mouse-work/",
+        "opencritic": "https://opencritic.com/game/21734/mouse-work",
+        "metacritic": "https://www.metacritic.com/game/mouse-work/",
         "wikipedia": "https://en.wikipedia.org/wiki/Mouse_Work",
         "nintendoWiki": "https://nintendo.fandom.com/wiki/Mouse_Work",
         "nintendoStore": "https://www.nintendo.com/us/store/products/mouse-work-switch-2/"

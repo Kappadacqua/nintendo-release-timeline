@@ -579,7 +579,7 @@
     "igdb:421954": {
       "slug": "hello-luigi",
       "url": "https://www.metacritic.com/game/hello-luigi/",
-      "checkedAt": "2026-11-30T13:34:44.778Z",
+      "checkedAt": "2026-12-07T13:18:24.538Z",
       "status": "ok",
       "name": "Hello, Luigi!",
       "platform": "nintendo-switch",
@@ -593,7 +593,7 @@
     "igdb:423780": {
       "slug": "fire-emblem-fortunes-weave-expansion-pass",
       "url": "https://www.metacritic.com/game/fire-emblem-fortunes-weave-expansion-pass/",
-      "checkedAt": "2026-11-30T13:34:39.372Z",
+      "checkedAt": "2026-12-07T13:18:17.883Z",
       "status": "ok",
       "name": "Fire Emblem: Fortune's Weave - Expansion Pass",
       "platform": "nintendo-switch-2",
@@ -607,14 +607,14 @@
     "igdb:405451": {
       "slug": "nintendo-switch-sports-resort",
       "url": "https://www.metacritic.com/game/nintendo-switch-sports-resort/",
-      "checkedAt": "2026-11-30T13:34:28.989Z",
+      "checkedAt": "2026-12-07T13:18:12.131Z",
       "status": "ok",
       "name": "Nintendo Switch Sports Resort",
       "platform": "nintendo-switch-2",
       "critic": 79,
       "criticCount": 95,
-      "user": 8.2,
-      "userCount": 368
+      "user": 8.3,
+      "userCount": 342
     },
     "igdb:403828": {
       "slug": "beyond-the-dark-nightwatch",
@@ -631,7 +631,7 @@
     "igdb:424071": {
       "slug": "hello-peach",
       "url": "https://www.metacritic.com/game/hello-peach/",
-      "checkedAt": "2026-11-30T13:34:54.372Z",
+      "checkedAt": "2026-12-07T13:18:30.130Z",
       "status": "ok",
       "name": "Hello, Peach!",
       "platform": "nintendo-switch",
@@ -645,14 +645,14 @@
     "igdb:405460": {
       "slug": "the-legend-of-zelda-ocarina-of-time-2026",
       "url": "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/",
-      "checkedAt": "2026-11-30T13:34:28.813Z",
+      "checkedAt": "2026-12-07T13:18:06.931Z",
       "status": "ok",
       "name": "The Legend of Zelda: Ocarina of Time",
       "platform": "nintendo-switch-2",
       "critic": 95,
-      "criticCount": 140,
-      "user": 8.3,
-      "userCount": 52005
+      "criticCount": 148,
+      "user": 9.1,
+      "userCount": 40167
     },
     "igdb:417169": {
       "slug": "pikmin-4-nintendo-switch-2-edition-dandori-academy",
@@ -669,7 +669,7 @@
     "igdb:405448": {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "url": "https://www.metacritic.com/game/xenoblade-chronicles-3/",
-      "checkedAt": "2026-12-06T11:50:54.773Z",
+      "checkedAt": "2026-12-07T13:17:53.071Z",
       "status": "ok",
       "matchedTitle": "Xenoblade Chronicles 3",
       "inheritedFrom": "xenoblade-chronicles-3",
@@ -678,8 +678,22 @@
       "critic": null,
       "criticCount": null,
       "user": 8.8,
-      "userCount": 1964,
+      "userCount": 1965,
       "criticTbd": true
+    },
+    "igdb:339137": {
+      "slug": "mouse-work",
+      "url": "https://www.metacritic.com/game/mouse-work/",
+      "checkedAt": "2026-12-07T13:17:52.904Z",
+      "status": "ok",
+      "name": "Mouse Work",
+      "platform": "nintendo-switch-2",
+      "critic": null,
+      "criticCount": null,
+      "user": null,
+      "userCount": null,
+      "criticTbd": true,
+      "userTbd": true
     }
   }
 }
