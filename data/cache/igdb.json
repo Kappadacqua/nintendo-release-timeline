@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T13:17:14.873Z",
+  "fetchedAt": "2026-12-08T14:20:54.888Z",
   "firstPartyIds": [
     164,
     408,
@@ -2985,7 +2985,8 @@
     427423,
     187969,
     430023,
-    51187
+    51187,
+    433674
   ],
   "games": [
     {
@@ -62729,6 +62730,14 @@
       "summary": "Get up and move in 12 motion-control sports! Gently swing your racket, pull back and aim like an archer, and more in 12 sports with intuitive motion controls. Move together in sports like Bowling and Basketball, duke it out in Boxing, and even battle with one thumb in Thumb Wrestling - there are lots of ways to compete and have fun together!",
       "websites": [
         {
+          "id": 1172580,
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_Sports_Resort",
+          "type": {
+            "id": 3,
+            "type": "Wikipedia"
+          }
+        },
+        {
           "id": 1068059,
           "url": "https://www.nintendo.com/us/store/products/nintendo-switch-sports-resort-switch-2/",
           "type": {
@@ -91690,12 +91699,21 @@
       ],
       "involved_companies": [
         {
-          "id": 324565,
+          "id": 433058,
           "company": {
             "id": 15443,
             "name": "Nitrome"
           },
           "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 433059,
+          "company": {
+            "id": 6918,
+            "name": "PM Studios"
+          },
+          "developer": false,
           "publisher": true
         }
       ],
