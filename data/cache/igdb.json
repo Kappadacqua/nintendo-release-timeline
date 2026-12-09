@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T14:20:54.888Z",
+  "fetchedAt": "2026-12-09T16:36:44.634Z",
   "firstPartyIds": [
     164,
     408,
@@ -2825,6 +2825,7 @@
     344727,
     402158,
     41826,
+    94180,
     47604,
     366883,
     59340,
@@ -2850,6 +2851,7 @@
     170277,
     3629,
     4562,
+    204385,
     26761,
     85135,
     67157,
@@ -2986,7 +2988,9 @@
     187969,
     430023,
     51187,
-    433674
+    433674,
+    74809,
+    433992
   ],
   "games": [
     {
@@ -25408,15 +25412,6 @@
       ],
       "involved_companies": [
         {
-          "id": 80814,
-          "company": {
-            "id": 1394,
-            "name": "Omega Force"
-          },
-          "developer": true,
-          "publisher": false
-        },
-        {
           "id": 132794,
           "company": {
             "id": 70,
@@ -25426,7 +25421,7 @@
           "publisher": true
         },
         {
-          "id": 141059,
+          "id": 369066,
           "company": {
             "id": 26,
             "name": "Square Enix"
@@ -25435,12 +25430,39 @@
           "publisher": true
         },
         {
-          "id": 253274,
+          "id": 369067,
           "company": {
             "id": 52267,
             "name": "Square Enix Business Division 5"
           },
           "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 433218,
+          "company": {
+            "id": 1394,
+            "name": "Omega Force"
+          },
+          "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 369068,
+          "company": {
+            "id": 2161,
+            "name": "Armor Project"
+          },
+          "developer": false,
+          "publisher": false
+        },
+        {
+          "id": 369069,
+          "company": {
+            "id": 11740,
+            "name": "Bird Studio"
+          },
+          "developer": false,
           "publisher": false
         }
       ],
@@ -61976,8 +61998,8 @@
         }
       ],
       "cover": {
-        "id": 569770,
-        "image_id": "coc7my"
+        "id": 648721,
+        "image_id": "codwk1"
       },
       "first_release_date": 1785888000,
       "involved_companies": [
@@ -62044,6 +62066,12 @@
       ],
       "screenshots": [
         {
+          "id": 1854870,
+          "height": 759,
+          "image_id": "sc13r86",
+          "width": 1350
+        },
+        {
           "id": 1854868,
           "height": 759,
           "image_id": "sc13r84",
@@ -62053,12 +62081,6 @@
           "id": 1854869,
           "height": 759,
           "image_id": "sc13r85",
-          "width": 1350
-        },
-        {
-          "id": 1854870,
-          "height": 759,
-          "image_id": "sc13r86",
           "width": 1350
         }
       ],
@@ -63062,7 +63084,7 @@
         }
       ],
       "slug": "pokemon-pokopia-dazzling-decorations",
-      "summary": "Harness your passion for fashion with cute new accessories, items, and Pokémon.",
+      "summary": "Dress up Ditto and your fellow Pokémon! Galcremie, a fashion-loving Alcremie, wants to see you and all your Pokémon friends decked out in the most stylish looks. Try out a laid-back look with a pair of sunglasses, get classy with a bow tie, and more—then pose for trendy pics with your most stylish room décor to impress Galcremie!\n\nThere are plenty of fashion options to check out, including some that can help you better match other Pokémon, like the Sylveon ribbon.\n\nPart 2: Dazzling Decorations also includes additional Pokémon to meet and furniture to collect.",
       "websites": [
         {
           "id": 1151340,
@@ -65873,6 +65895,146 @@
       ],
       "slug": "pokemon-legends-z-a-nintendo-switch-2-edition-plus-mega-dimension",
       "summary": "A bundle that includes both the Pokémon Legends: Z-A game and the Mega Dimension DLC\n\nA new adventure awaits within Lumiose City, where an urban redevelopment plan is underway to shape the city into a place that belongs to both people and Pokémon. Please look forward to seeing it for yourself.​\n\nMysterious distortions have appeared without warning in Lumiose City. They seem to connect to a space known as Hyperspace Lumiose...and the mythical Pokémon Hoopa might have some part to play.",
+      "game_type": {
+        "id": 3,
+        "type": "Bundle"
+      }
+    },
+    {
+      "id": 433992,
+      "artworks": [
+        {
+          "id": 335428,
+          "alpha_channel": false,
+          "height": 1080,
+          "image_id": "ar76tg",
+          "width": 1920,
+          "artwork_type": 3
+        }
+      ],
+      "cover": {
+        "id": 648737,
+        "image_id": "codwkh"
+      },
+      "first_release_date": 1780963200,
+      "genres": [
+        {
+          "id": 13,
+          "name": "Simulator"
+        },
+        {
+          "id": 31,
+          "name": "Adventure"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 434116,
+          "company": {
+            "id": 1394,
+            "name": "Omega Force"
+          },
+          "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 434117,
+          "company": {
+            "id": 1617,
+            "name": "Game Freak"
+          },
+          "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 434118,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        },
+        {
+          "id": 434119,
+          "company": {
+            "id": 1074,
+            "name": "The Pokémon Company"
+          },
+          "developer": false,
+          "publisher": true
+        }
+      ],
+      "name": "Pokémon Pokopia Expansion Pass",
+      "platforms": [
+        508
+      ],
+      "release_dates": [
+        {
+          "id": 1006788,
+          "date": 1780963200,
+          "platform": 508,
+          "y": 2026,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 2014509,
+          "height": 1080,
+          "image_id": "sc176el",
+          "width": 1920
+        },
+        {
+          "id": 2014511,
+          "height": 1080,
+          "image_id": "sc176en",
+          "width": 1920
+        },
+        {
+          "id": 2014507,
+          "height": 1080,
+          "image_id": "sc176ej",
+          "width": 1920
+        },
+        {
+          "id": 2014508,
+          "height": 1080,
+          "image_id": "sc176ek",
+          "width": 1920
+        },
+        {
+          "id": 2014512,
+          "height": 1080,
+          "image_id": "sc176eo",
+          "width": 1920
+        },
+        {
+          "id": 2014510,
+          "height": 1080,
+          "image_id": "sc176em",
+          "width": 1920
+        }
+      ],
+      "slug": "pokemon-pokopia-expansion-pass",
+      "summary": "Expand your world with more areas to explore, Pokémon to meet, and items to decorate your homes with! The additional content from the Pokémon Pokopia Expansion Pass paid DLC will be released in three parts, but one purchase gets you access to everything.",
+      "websites": [
+        {
+          "id": 1174049,
+          "url": "https://www.nintendo.com/us/store/products/pokemon-pokopia-expansion-pass-70070000037146-switch-2/",
+          "type": {
+            "id": 24,
+            "type": "Nintendo"
+          }
+        }
+      ],
       "game_type": {
         "id": 3,
         "type": "Bundle"
