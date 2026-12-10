@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:38:22.894Z",
+  "generatedAt": "2026-12-10T18:05:32.130Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3327,7 +3327,7 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5t8.jpg",
       "summary": "Peach is ready to play! Touch Peach's face to play together with your children in Hello, Peach! for Nintendo Switch. You can also play on Nintendo Switch 2!",
       "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc15w6j.jpg",
-      "developer": null,
+      "developer": "Nintendo",
       "genres": [
         "Point & click"
       ],
@@ -3733,7 +3733,13 @@
             "count": 91,
             "inheritedFrom": "13148"
           },
-          "metacritic": null
+          "metacritic": {
+            "value": 86,
+            "scale": 100,
+            "normalized": 86,
+            "count": 4,
+            "inheritedFrom": "xenoblade-chronicles-3"
+          }
         },
         "user": {
           "metacritic": {
@@ -3780,7 +3786,12 @@
       "scores": {
         "critic": {
           "opencritic": null,
-          "metacritic": null
+          "metacritic": {
+            "value": 80,
+            "scale": 100,
+            "normalized": 80,
+            "count": 5
+          }
         },
         "user": {
           "metacritic": null,
@@ -3920,7 +3931,7 @@
         "backloggd": "https://backloggd.com/games/kirby-and-the-world-beyond/",
         "wikipedia": "https://en.wikipedia.org/wiki/Kirby_and_the_World_Beyond",
         "nintendoWiki": "https://nintendo.fandom.com/wiki/Kirby_and_the_World_Beyond",
-        "nintendoStore": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
+        "nintendoStore": "https://www.nintendo.it/-/-3188542.html"
       },
       "dateHistory": [
         {
@@ -3968,16 +3979,16 @@
       },
       "links": {
         "backloggd": "https://backloggd.com/games/ninjala-2-the-uncharted-planet/",
-        "wikipedia": "https://en.wikipedia.org/wiki/Ninjala_2%3A_The_Uncharted_Planet"
+        "wikipedia": "https://en.wikipedia.org/wiki/Ninjala_2:_The_Uncharted_Planet"
       }
     },
     {
-      "id": "igdb:417170",
+      "id": "igdb:382401",
       "kind": "game",
       "title": "Onyx: The Dark Grip",
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvcg.jpg",
-      "summary": "Set in an isolated town trapped in an endless winter, ONYX: The Dark Grip challenges players to survive through two deeply intertwined roles. As The Vessel, players explore a bleak, frozen world, fight for survival, manage scarce resources and confront the dangers hiding within the town and beneath its snow. But human strength can only go so far. When The Vessel cannot survive alone, players become The God, reaching directly into his world to manipulate reality, protect their host and change what happens beyond the limits of an ordinary human being. Survival depends on knowing when to act as The Vessel and when to intervene as The God.",
-      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc1549r.jpg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvvv.jpg",
+      "summary": "Survive as a vessel, intervene as a god. You play as the mysterious Entity, guiding the actions of a lone traveler who has arrived in the desolate ghost town. Use your powers to manipulate the environment and prevent your puppet from descending into the depths of madness.",
+      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/sc157ml.jpg",
       "developer": "Bloober Team",
       "genres": [
         "Adventure"
@@ -4007,7 +4018,7 @@
         }
       },
       "links": {
-        "backloggd": "https://backloggd.com/games/onyx-the-dark-grip/",
+        "backloggd": "https://backloggd.com/games/onyx-the-dark-grip--1/",
         "wikipedia": "https://en.wikipedia.org/wiki/Onyx:_The_Dark_Grip"
       }
     },
@@ -4251,7 +4262,7 @@
         "backloggd": "https://backloggd.com/games/xenoblade-genesis/",
         "wikipedia": "https://en.wikipedia.org/wiki/Xenoblade_Genesis",
         "nintendoWiki": "https://nintendo.fandom.com/wiki/Xenoblade_Genesis",
-        "nintendoStore": "https://www.nintendo.com/us/store/products/xenoblade-genesis-switch-2/"
+        "nintendoStore": "https://www.nintendo.it/-/-3116253.html"
       }
     },
     {

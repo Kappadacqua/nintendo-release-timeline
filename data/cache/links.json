@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T16:37:23.255Z",
+  "fetchedAt": "2026-12-10T18:05:04.593Z",
   "wikipediaBySlug": {
     "pokemon-champions": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Champions",
     "mario-kart-world": "https://en.wikipedia.org/wiki/Mario_Kart_World",
@@ -40,7 +40,10 @@
     "pikmin-4": "https://en.wikipedia.org/wiki/Pikmin_4",
     "pokemon-waves": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Waves",
     "pokemon-winds": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Winds",
-    "kirby-and-the-world-beyond": "https://en.wikipedia.org/wiki/Kirby_and_the_World_Beyond"
+    "kirby-and-the-world-beyond": "https://en.wikipedia.org/wiki/Kirby_and_the_World_Beyond",
+    "xenoblade-genesis": "https://en.wikipedia.org/wiki/Xenoblade_Genesis",
+    "ninjala-2-the-uncharted-planet": "https://en.wikipedia.org/wiki/Ninjala_2:_The_Uncharted_Planet",
+    "onyx-the-dark-grip--1": "https://en.wikipedia.org/wiki/Onyx:_The_Dark_Grip"
   },
   "wikipediaByTitle": {
     "Super Mario Party Jamboree": "https://en.wikipedia.org/wiki/Super_Mario_Party_Jamboree",
@@ -148,7 +151,9 @@
     "animal-crossing-new-horizons": "1438623",
     "xenoblade-chronicles-definitive-edition": "1633054",
     "xenoblade-chronicles-3": "2168340",
-    "pikmin-4": "2267217"
+    "pikmin-4": "2267217",
+    "xenoblade-genesis": "3116253",
+    "kirby-and-the-world-beyond": "3188542"
   },
   "eshopUsBySlug": {
     "pokemon-champions": "pokemon-champions-switch",
@@ -182,7 +187,9 @@
     "pokemon-waves": "pokemon-waves-switch-2",
     "pokemon-winds": "pokemon-winds-switch-2",
     "xenoblade-chronicles-3-nintendo-switch-2-edition": "xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2",
-    "mouse-work": "mouse-work-switch-2"
+    "mouse-work": "mouse-work-switch-2",
+    "xenoblade-genesis": "xenoblade-genesis-switch-2",
+    "kirby-and-the-world-beyond": "kirby-and-the-world-beyond-switch-2"
   },
   "opencriticBySlug": {
     "pokemon-champions": "20303",
