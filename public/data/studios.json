@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:05:32.130Z",
+  "generatedAt": "2026-12-11T19:29:43.609Z",
   "studios": [
     {
       "name": "MercurySteam",
@@ -34,6 +34,18 @@
         "title": "Kirby and the World Beyond",
         "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codtn3.jpg",
         "date": "2027-03-04"
+      },
+      "hasSwitch2Game": true
+    },
+    {
+      "name": "FromSoftware",
+      "url": null,
+      "category": "partner",
+      "game": {
+        "id": "igdb:338104",
+        "title": "The Duskbloods",
+        "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdu.jpg",
+        "date": "2027-03-18"
       },
       "hasSwitch2Game": true
     },
@@ -342,18 +354,6 @@
         "id": "manual:bit-boy-arcade-2",
         "title": "Bit Boy!! Arcade 2",
         "coverUrl": "covers/placeholder.svg"
-      }
-    },
-    {
-      "name": "FromSoftware",
-      "url": null,
-      "category": "partner",
-      "game": null,
-      "hasSwitch2Game": true,
-      "tbaGame": {
-        "id": "igdb:338104",
-        "title": "The Duskbloods",
-        "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqn8.jpg"
       }
     },
     {

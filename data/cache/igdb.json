@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T18:04:27.156Z",
+  "fetchedAt": "2026-12-11T19:28:37.187Z",
   "firstPartyIds": [
     164,
     408,
@@ -2823,7 +2823,6 @@
     401088,
     402033,
     344727,
-    402158,
     41826,
     94180,
     47604,
@@ -2990,7 +2989,8 @@
     51187,
     433674,
     74809,
-    433992
+    433992,
+    402158
   ],
   "games": [
     {
@@ -48575,10 +48575,10 @@
         }
       ],
       "cover": {
-        "id": 594404,
-        "image_id": "cocqn8"
+        "id": 649794,
+        "image_id": "codxdu"
       },
-      "first_release_date": 1830211200,
+      "first_release_date": 1805328000,
       "involved_companies": [
         {
           "id": 313967,
@@ -48605,13 +48605,13 @@
       ],
       "release_dates": [
         {
-          "id": 983984,
-          "date": 1830211200,
+          "id": 1008405,
+          "date": 1805328000,
           "platform": 508,
           "y": 2027,
           "date_format": {
-            "id": 2,
-            "format": "YYYY"
+            "id": 0,
+            "format": "YYYYMMDD"
           },
           "release_region": {
             "id": 8,
@@ -63112,6 +63112,10 @@
           "artwork_type": 1
         }
       ],
+      "cover": {
+        "id": 649796,
+        "image_id": "codxdw"
+      },
       "first_release_date": 1830211200,
       "involved_companies": [
         {
@@ -65475,33 +65479,37 @@
       ],
       "release_dates": [
         {
-          "id": 978968,
-          "platform": 39,
-          "date_format": {
-            "id": 7,
-            "format": "TBD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        },
-        {
-          "id": 978969,
-          "platform": 34,
-          "date_format": {
-            "id": 7,
-            "format": "TBD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        },
-        {
           "id": 974610,
           "date": 1791158400,
           "platform": 130,
+          "y": 2026,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 1008352,
+          "date": 1791936000,
+          "platform": 34,
+          "y": 2026,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 1008353,
+          "date": 1794268800,
+          "platform": 39,
           "y": 2026,
           "date_format": {
             "id": 0,
@@ -65550,6 +65558,30 @@
           "type": {
             "id": 2,
             "type": "Community Wiki"
+          }
+        },
+        {
+          "id": 1175781,
+          "url": "https://apps.apple.com/us/app/hello-luigi/id6752688253",
+          "type": {
+            "id": 11,
+            "type": "App Store (iPad)"
+          }
+        },
+        {
+          "id": 1175782,
+          "url": "https://play.google.com/store/apps/details?id=com.nintendo.zala",
+          "type": {
+            "id": 12,
+            "type": "Google Play"
+          }
+        },
+        {
+          "id": 1175783,
+          "url": "https://apps.apple.com/us/app/hello-luigi/id6752688253",
+          "type": {
+            "id": 10,
+            "type": "App Store (iPhone)"
           }
         }
       ],
@@ -65808,6 +65840,30 @@
       "slug": "hello-peach",
       "summary": "Peach is ready to play! Touch Peach's face to play together with your children in Hello, Peach! for Nintendo Switch. You can also play on Nintendo Switch 2!",
       "websites": [
+        {
+          "id": 1175776,
+          "url": "https://play.google.com/store/apps/details?id=com.nintendo.zapa",
+          "type": {
+            "id": 12,
+            "type": "Google Play"
+          }
+        },
+        {
+          "id": 1175777,
+          "url": "https://apps.apple.com/us/app/hello-peach/id6752687914",
+          "type": {
+            "id": 11,
+            "type": "App Store (iPad)"
+          }
+        },
+        {
+          "id": 1175778,
+          "url": "https://apps.apple.com/us/app/hello-peach/id6752687914",
+          "type": {
+            "id": 10,
+            "type": "App Store (iPhone)"
+          }
+        },
         {
           "id": 1136612,
           "url": "https://www.nintendo.com/us/store/products/hello-peach-switch/",

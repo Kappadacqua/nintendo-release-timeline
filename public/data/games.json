@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:05:32.130Z",
+  "generatedAt": "2026-12-11T19:29:43.609Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3730,14 +3730,14 @@
             "value": 88,
             "scale": 100,
             "normalized": 88,
-            "count": 91,
+            "count": 92,
             "inheritedFrom": "13148"
           },
           "metacritic": {
             "value": 86,
             "scale": 100,
             "normalized": 86,
-            "count": 4,
+            "count": 7,
             "inheritedFrom": "xenoblade-chronicles-3"
           }
         },
@@ -3746,7 +3746,7 @@
             "value": 8.8,
             "scale": 10,
             "normalized": 88,
-            "count": 1968,
+            "count": 1971,
             "inheritedFrom": "xenoblade-chronicles-3"
           },
           "backloggd": null
@@ -3945,6 +3945,52 @@
       ]
     },
     {
+      "id": "igdb:338104",
+      "kind": "game",
+      "title": "The Duskbloods",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdu.jpg",
+      "summary": "An online multiplayer PvPvE game where players vie for supremacy among themselves and against challenging foes. Play as the \"Bloodsworn\"; a group that has transcended human strength thanks to their special blood, and throw yourself into a violent fray for \"First Blood\" as the twilight of humanity approaches. The moontears will flow for one and one alone.",
+      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/scw2ws.jpg",
+      "developer": "FromSoftware",
+      "genres": [],
+      "releaseDates": {
+        "JP": "2027-03-18",
+        "EU": "2027-03-18",
+        "NA": "2027-03-18"
+      },
+      "firstReleaseDate": "2027-03-18",
+      "exclusivity": "exclusive",
+      "firstParty": true,
+      "alsoOnSwitch1": false,
+      "onOtherConsoles": false,
+      "scores": {
+        "critic": {
+          "opencritic": null,
+          "metacritic": null
+        },
+        "user": {
+          "metacritic": null,
+          "backloggd": null
+        }
+      },
+      "links": {
+        "backloggd": "https://backloggd.com/games/the-duskbloods/",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Duskbloods",
+        "nintendoWiki": "https://nintendo.fandom.com/wiki/The_Duskbloods",
+        "nintendoStore": "https://www.nintendo.it/-/-2789410.html"
+      },
+      "dateHistory": [
+        {
+          "date": "2026-09-26",
+          "firstReleaseDate": null
+        },
+        {
+          "date": "2026-12-11",
+          "firstReleaseDate": "2027-03-18"
+        }
+      ]
+    },
+    {
       "id": "igdb:405438",
       "kind": "game",
       "title": "Ninjala 2: The Uncharted Planet",
@@ -4027,7 +4073,7 @@
       "kind": "dlc",
       "title": "Pokémon Pokopia: Part 3",
       "baseGameTitle": "Pokémon Pokopia",
-      "coverUrl": "covers/placeholder.svg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdw.jpg",
       "summary": null,
       "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/ar6c2r.jpg",
       "developer": "Omega Force",
@@ -4181,46 +4227,6 @@
       "vagueRelease": {
         "year": 2027,
         "label": "2027"
-      }
-    },
-    {
-      "id": "igdb:338104",
-      "kind": "game",
-      "title": "The Duskbloods",
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqn8.jpg",
-      "summary": "An online multiplayer PvPvE game where players vie for supremacy among themselves and against challenging foes. Play as the \"Bloodsworn\"; a group that has transcended human strength thanks to their special blood, and throw yourself into a violent fray for \"First Blood\" as the twilight of humanity approaches. The moontears will flow for one and one alone.",
-      "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/scw2ws.jpg",
-      "developer": "FromSoftware",
-      "genres": [],
-      "releaseDates": {
-        "JP": null,
-        "EU": null,
-        "NA": null
-      },
-      "firstReleaseDate": null,
-      "vagueRelease": {
-        "year": 2027,
-        "label": "2027"
-      },
-      "exclusivity": "exclusive",
-      "firstParty": true,
-      "alsoOnSwitch1": false,
-      "onOtherConsoles": false,
-      "scores": {
-        "critic": {
-          "opencritic": null,
-          "metacritic": null
-        },
-        "user": {
-          "metacritic": null,
-          "backloggd": null
-        }
-      },
-      "links": {
-        "backloggd": "https://backloggd.com/games/the-duskbloods/",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_Duskbloods",
-        "nintendoWiki": "https://nintendo.fandom.com/wiki/The_Duskbloods",
-        "nintendoStore": "https://www.nintendo.it/-/-2789410.html"
       }
     },
     {
