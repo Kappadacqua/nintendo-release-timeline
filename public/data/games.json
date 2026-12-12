@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:29:43.609Z",
+  "generatedAt": "2026-12-12T18:07:14.317Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3743,10 +3743,10 @@
         },
         "user": {
           "metacritic": {
-            "value": 8.8,
+            "value": 10,
             "scale": 10,
-            "normalized": 88,
-            "count": 1971,
+            "normalized": 100,
+            "count": null,
             "inheritedFrom": "xenoblade-chronicles-3"
           },
           "backloggd": null
@@ -3759,6 +3759,18 @@
         "wikipedia": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3",
         "nintendoWiki": "https://nintendo.fandom.com/wiki/Xenoblade_Chronicles_3",
         "nintendoStore": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2/"
+      },
+      "scoreHistory": {
+        "metacriticUser": [
+          {
+            "date": "2026-12-03",
+            "normalized": 88
+          },
+          {
+            "date": "2026-12-12",
+            "normalized": 100
+          }
+        ]
       }
     },
     {
@@ -3794,7 +3806,12 @@
           }
         },
         "user": {
-          "metacritic": null,
+          "metacritic": {
+            "value": 8.5,
+            "scale": 10,
+            "normalized": 85,
+            "count": 4
+          },
           "backloggd": null
         }
       },
