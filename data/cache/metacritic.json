@@ -669,7 +669,7 @@
     "igdb:405448": {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "url": "https://www.metacritic.com/game/xenoblade-chronicles-3/",
-      "checkedAt": "2026-12-12T18:07:00.429Z",
+      "checkedAt": "2026-12-13T17:35:13.276Z",
       "status": "ok",
       "matchedTitle": "Xenoblade Chronicles 3",
       "inheritedFrom": "xenoblade-chronicles-3",
@@ -677,13 +677,13 @@
       "platform": "nintendo-switch-2",
       "critic": 86,
       "criticCount": 7,
-      "user": 10,
-      "userCount": null
+      "user": 8.8,
+      "userCount": 1974
     },
     "igdb:339137": {
       "slug": "mouse-work",
       "url": "https://www.metacritic.com/game/mouse-work/",
-      "checkedAt": "2026-12-12T18:06:54.236Z",
+      "checkedAt": "2026-12-13T17:35:08.935Z",
       "status": "ok",
       "name": "Mouse Work",
       "platform": "nintendo-switch-2",
@@ -695,7 +695,7 @@
     "igdb:407137": {
       "slug": "pokemon-pokopia-dazzling-decorations",
       "url": "https://www.metacritic.com/game/pokemon-pokopia-dazzling-decorations/",
-      "checkedAt": "2026-12-12T18:06:48.293Z",
+      "checkedAt": "2026-12-13T17:35:02.810Z",
       "status": "not-found",
       "httpStatus": 404
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:07:14.317Z",
+  "generatedAt": "2026-12-13T17:35:26.800Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -207,7 +207,6 @@
         "opencritic": "https://opencritic.com/game/18663/fast-fusion",
         "metacritic": "https://www.metacritic.com/game/fast-fusion/",
         "wikipedia": "https://en.wikipedia.org/wiki/Fast_Fusion",
-        "nintendoWiki": "https://nintendo.fandom.com/wiki/FAST_Fusion",
         "nintendoStore": "https://www.nintendo.com/us/store/products/fast-fusion-switch-2/"
       },
       "scoreHistory": {
@@ -3743,10 +3742,10 @@
         },
         "user": {
           "metacritic": {
-            "value": 10,
+            "value": 8.8,
             "scale": 10,
-            "normalized": 100,
-            "count": null,
+            "normalized": 88,
+            "count": 1974,
             "inheritedFrom": "xenoblade-chronicles-3"
           },
           "backloggd": null
@@ -3769,6 +3768,10 @@
           {
             "date": "2026-12-12",
             "normalized": 100
+          },
+          {
+            "date": "2026-12-13",
+            "normalized": 88
           }
         ]
       }
