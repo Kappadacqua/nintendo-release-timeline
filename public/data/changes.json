@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:35:26.800Z",
+  "generatedAt": "2026-12-14T19:12:27.886Z",
   "changes": [
     {
       "date": "2026-12-10",
@@ -52,11 +52,6 @@
       "type": "reviews-in",
       "source": "metacritic",
       "normalized": 79
-    },
-    {
-      "date": "2026-10-14",
-      "id": "igdb:421954",
-      "type": "new"
     }
   ]
 }

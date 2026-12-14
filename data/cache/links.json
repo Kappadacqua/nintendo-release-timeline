@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T17:34:41.375Z",
+  "fetchedAt": "2026-12-14T19:07:28.716Z",
   "wikipediaBySlug": {
     "pokemon-champions": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Champions",
     "mario-kart-world": "https://en.wikipedia.org/wiki/Mario_Kart_World",
@@ -133,7 +133,8 @@
     "Hello, Luigi!": "https://nintendo.fandom.com/wiki/Hello%2C_Luigi!",
     "Hello, Peach!": "https://nintendo.fandom.com/wiki/Hello%2C_Peach!",
     "Mouse Work": "https://nintendo.fandom.com/wiki/Mouse_Work",
-    "Shine Post: Be Your Idol!": "https://nintendo.fandom.com/wiki/Shine_Post%3A_Be_Your_Idol!"
+    "Shine Post: Be Your Idol!": "https://nintendo.fandom.com/wiki/Shine_Post%3A_Be_Your_Idol!",
+    "Fast Fusion": "https://nintendo.fandom.com/wiki/FAST_Fusion"
   },
   "eshopEuBySlug": {
     "nintendo-switch-2-welcome-tour": "2789271",

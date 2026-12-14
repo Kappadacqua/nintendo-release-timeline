@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T17:34:11.969Z",
+  "fetchedAt": "2026-12-14T19:06:53.098Z",
   "firstPartyIds": [
     164,
     408,
@@ -48705,6 +48705,14 @@
           }
         },
         {
+          "id": 1178138,
+          "url": "https://en.wikipedia.org/wiki/The_Duskbloods",
+          "type": {
+            "id": 3,
+            "type": "Wikipedia"
+          }
+        },
+        {
           "id": 1138074,
           "url": "https://duskbloods.net/",
           "type": {
@@ -57142,6 +57150,12 @@
       ],
       "screenshots": [
         {
+          "id": 1077493,
+          "height": 900,
+          "image_id": "scn3ed",
+          "width": 1600
+        },
+        {
           "id": 1077489,
           "height": 900,
           "image_id": "scn3e9",
@@ -57163,12 +57177,6 @@
           "id": 1077492,
           "height": 900,
           "image_id": "scn3ec",
-          "width": 1600
-        },
-        {
-          "id": 1077493,
-          "height": 900,
-          "image_id": "scn3ed",
           "width": 1600
         },
         {
@@ -76330,6 +76338,14 @@
       "slug": "terranigma--1",
       "summary": "Thematic boldness. Stunning character design. Excellent music. Smooth gameplay. Terranigma had it all... except a modern re-release. Now, the beloved action JRPG classic is back for the first time since 1995!",
       "websites": [
+        {
+          "id": 1177941,
+          "url": "https://www.nintendo.com/us/store/products/terranigma-switch/",
+          "type": {
+            "id": 24,
+            "type": "Nintendo"
+          }
+        },
         {
           "id": 1100999,
           "url": "https://store.steampowered.com/app/4193690",
