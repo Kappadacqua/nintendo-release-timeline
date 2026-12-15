@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T19:06:53.098Z",
+  "fetchedAt": "2026-12-15T22:59:48.295Z",
   "firstPartyIds": [
     164,
     408,
@@ -8762,11 +8762,27 @@
       "id": 90101,
       "artworks": [
         {
-          "id": 172665,
+          "id": 337802,
           "alpha_channel": false,
           "height": 1410,
-          "image_id": "ar3p89",
+          "image_id": "ar78ne",
           "width": 900,
+          "artwork_type": 3
+        },
+        {
+          "id": 293241,
+          "alpha_channel": false,
+          "height": 1318,
+          "image_id": "ar6a9l",
+          "width": 1960,
+          "artwork_type": 1
+        },
+        {
+          "id": 290080,
+          "alpha_channel": false,
+          "height": 2780,
+          "image_id": "ar67ts",
+          "width": 4096,
           "artwork_type": 3
         },
         {
@@ -42892,6 +42908,24 @@
     },
     {
       "id": 239932,
+      "artworks": [
+        {
+          "id": 308356,
+          "alpha_channel": false,
+          "height": 1105,
+          "image_id": "ar6lxg",
+          "width": 1920,
+          "artwork_type": 2
+        },
+        {
+          "id": 308357,
+          "alpha_channel": true,
+          "height": 1473,
+          "image_id": "ar6lxh",
+          "width": 2560,
+          "artwork_type": 2
+        }
+      ],
       "cover": {
         "id": 530134,
         "image_id": "cobd1y"
@@ -81826,6 +81860,10 @@
     },
     {
       "id": 406449,
+      "cover": {
+        "id": 571290,
+        "image_id": "coc8t6"
+      },
       "first_release_date": 1658361600,
       "name": "Mario Strikers: Battle League - Version 1.1.0",
       "parent_game": {
@@ -81852,6 +81890,7 @@
         }
       ],
       "slug": "mario-strikers-battle-league-version-1-dot-1-0",
+      "summary": "In this free update for Mario Strikers: Battle League, you get these pieces of additional content:\n- Two new characters: Daisy and Shy Guy\n- The Desert Ruin Stage\n- The Knight Gear Set",
       "game_type": {
         "id": 14,
         "type": "Update"

@@ -657,47 +657,54 @@
     "igdb:417169": {
       "slug": "pikmin-4-nintendo-switch-2-edition-dandori-academy",
       "url": "https://www.metacritic.com/game/pikmin-4-nintendo-switch-2-edition-plus-dandori/",
-      "checkedAt": "2026-12-08T14:22:39.370Z",
+      "checkedAt": "2026-12-15T23:00:43.902Z",
       "status": "ok",
       "name": "Pikmin 4: Nintendo Switch 2 Edition + Dandori Academy",
       "platform": "nintendo-switch-2",
       "critic": 83,
       "criticCount": 41,
       "user": 6.6,
-      "userCount": 237
+      "userCount": 240
     },
     "igdb:405448": {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "url": "https://www.metacritic.com/game/xenoblade-chronicles-3/",
-      "checkedAt": "2026-12-14T19:07:51.545Z",
+      "checkedAt": "2026-12-15T23:00:31.212Z",
       "status": "ok",
       "matchedTitle": "Xenoblade Chronicles 3",
       "inheritedFrom": "xenoblade-chronicles-3",
       "name": "Xenoblade Chronicles 3",
       "platform": "nintendo-switch-2",
-      "critic": 86,
-      "criticCount": 7,
+      "critic": 87,
+      "criticCount": 8,
       "user": 8.8,
       "userCount": 1975
     },
     "igdb:339137": {
       "slug": "mouse-work",
       "url": "https://www.metacritic.com/game/mouse-work/",
-      "checkedAt": "2026-12-14T19:07:46.298Z",
+      "checkedAt": "2026-12-15T23:00:26.941Z",
       "status": "ok",
       "name": "Mouse Work",
       "platform": "nintendo-switch-2",
       "critic": 80,
-      "criticCount": 5,
+      "criticCount": 6,
       "user": 8.5,
       "userCount": 4
     },
     "igdb:407137": {
       "slug": "pokemon-pokopia-dazzling-decorations",
       "url": "https://www.metacritic.com/game/pokemon-pokopia-dazzling-decorations/",
-      "checkedAt": "2026-12-14T19:07:42.046Z",
-      "status": "not-found",
-      "httpStatus": 404
+      "checkedAt": "2026-12-15T23:00:26.265Z",
+      "status": "ok",
+      "name": "Pokemon Pokopia: Dazzling Decorations",
+      "platform": "nintendo-switch-2",
+      "critic": null,
+      "criticCount": 1,
+      "user": null,
+      "userCount": null,
+      "criticTbd": true,
+      "userTbd": true
     }
   }
 }

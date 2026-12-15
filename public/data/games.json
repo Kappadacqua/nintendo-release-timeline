@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:12:27.886Z",
+  "generatedAt": "2026-12-15T23:00:52.954Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3732,7 +3732,7 @@
             "value": 6.6,
             "scale": 10,
             "normalized": 66,
-            "count": 237
+            "count": 240
           },
           "backloggd": null
         }
@@ -3868,10 +3868,10 @@
             "inheritedFrom": "13148"
           },
           "metacritic": {
-            "value": 86,
+            "value": 87,
             "scale": 100,
-            "normalized": 86,
-            "count": 7,
+            "normalized": 87,
+            "count": 8,
             "inheritedFrom": "xenoblade-chronicles-3"
           }
         },
@@ -3895,6 +3895,16 @@
         "nintendoStore": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2/"
       },
       "scoreHistory": {
+        "metacritic": [
+          {
+            "date": "2026-12-10",
+            "normalized": 86
+          },
+          {
+            "date": "2026-12-15",
+            "normalized": 87
+          }
+        ],
         "metacriticUser": [
           {
             "date": "2026-12-03",
@@ -3935,12 +3945,17 @@
       "onOtherConsoles": false,
       "scores": {
         "critic": {
-          "opencritic": null,
+          "opencritic": {
+            "value": 78,
+            "scale": 100,
+            "normalized": 78,
+            "count": 3
+          },
           "metacritic": {
             "value": 80,
             "scale": 100,
             "normalized": 80,
-            "count": 5
+            "count": 6
           }
         },
         "user": {

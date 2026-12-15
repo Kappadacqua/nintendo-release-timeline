@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T19:06:52.787Z",
+  "fetchedAt": "2026-12-15T22:59:47.993Z",
   "source": "https://nintendo.fandom.com/wiki/Category:First_party_developers",
   "studios": [
     {
@@ -100,7 +100,6 @@
       "title": "Nintendo Entertainment Analysis & Development",
       "url": "https://nintendo.fandom.com/wiki/Nintendo_Entertainment_Analysis_%26_Development",
       "categories": [
-        "Class C articles",
         "First party developers",
         "Group articles",
         "Nintendo divisions"
@@ -280,7 +279,6 @@
       "title": "Nintendo Research & Development 1",
       "url": "https://nintendo.fandom.com/wiki/Nintendo_Research_%26_Development_1",
       "categories": [
-        "Class A articles",
         "Company articles",
         "First party developers",
         "Nintendo divisions"
@@ -293,11 +291,9 @@
       "title": "Nintendo Research & Development 2",
       "url": "https://nintendo.fandom.com/wiki/Nintendo_Research_%26_Development_2",
       "categories": [
-        "Class B articles",
         "First party developers",
         "Group articles",
-        "Nintendo divisions",
-        "Stubs"
+        "Nintendo divisions"
       ],
       "defunct": "[[2004]]",
       "active": true,
