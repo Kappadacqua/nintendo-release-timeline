@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T14:19:32.234Z",
+  "fetchedAt": "2026-12-17T09:44:45.138Z",
   "firstPartyIds": [
     164,
     408,
@@ -54494,6 +54494,14 @@
           "image_id": "ar4iqj",
           "width": 1600,
           "artwork_type": 4
+        },
+        {
+          "id": 339338,
+          "alpha_channel": false,
+          "height": 800,
+          "image_id": "ar79u2",
+          "width": 600,
+          "artwork_type": 3
         },
         {
           "id": 6172,

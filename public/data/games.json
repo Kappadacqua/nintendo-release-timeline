@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:20:07.105Z",
+  "generatedAt": "2026-12-17T09:45:31.200Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3960,9 +3960,9 @@
         },
         "user": {
           "metacritic": {
-            "value": 8.5,
+            "value": 8,
             "scale": 10,
-            "normalized": 85,
+            "normalized": 80,
             "count": 4
           },
           "backloggd": null
@@ -3985,7 +3985,19 @@
           "date": "2026-11-11",
           "firstReleaseDate": "2026-12-07"
         }
-      ]
+      ],
+      "scoreHistory": {
+        "metacriticUser": [
+          {
+            "date": "2026-12-12",
+            "normalized": 85
+          },
+          {
+            "date": "2026-12-17",
+            "normalized": 80
+          }
+        ]
+      }
     },
     {
       "id": "igdb:408719",
