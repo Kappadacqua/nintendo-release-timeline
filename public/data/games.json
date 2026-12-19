@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:32:04.389Z",
+  "generatedAt": "2026-12-19T09:10:34.584Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3868,10 +3868,10 @@
             "inheritedFrom": "13148"
           },
           "metacritic": {
-            "value": 87,
+            "value": 88,
             "scale": 100,
-            "normalized": 87,
-            "count": 8,
+            "normalized": 88,
+            "count": 11,
             "inheritedFrom": "xenoblade-chronicles-3"
           }
         },
@@ -3880,7 +3880,7 @@
             "value": 8.8,
             "scale": 10,
             "normalized": 88,
-            "count": 1975,
+            "count": 1976,
             "inheritedFrom": "xenoblade-chronicles-3"
           },
           "backloggd": null
@@ -3903,6 +3903,10 @@
           {
             "date": "2026-12-15",
             "normalized": 87
+          },
+          {
+            "date": "2026-12-19",
+            "normalized": 88
           }
         ],
         "metacriticUser": [

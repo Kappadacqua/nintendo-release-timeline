@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-18T09:31:16.609Z",
+  "fetchedAt": "2026-12-19T09:09:07.442Z",
   "opencritic": {
     "enabled": true,
-    "searchesUsed": 7,
-    "requestsUsed": 1,
+    "searchesUsed": 3,
+    "requestsUsed": 2,
     "budgetExhausted": false,
     "stoppedBecause": null,
     "errors": [],
@@ -11,12 +11,14 @@
   },
   "metacritic": {
     "enabled": true,
-    "due": 2,
-    "checked": 2,
-    "requestsUsed": 2,
+    "due": 3,
+    "checked": 3,
+    "requestsUsed": 5,
     "budgetExhausted": false,
     "stoppedBecause": null,
-    "errors": []
+    "errors": [
+      "Pokémon Pokopia: Dazzling Decorations: Metacritic page layout not recognized at https://www.metacritic.com/game/pokemon-pokopia-dazzling-decorations/ — not found: user score (data-testid=\"user-reviews\", aria-label \"User score …\"). Previous scores kept; update parseMetacriticPage in scripts/lib/metacritic.ts."
+    ]
   },
   "linkErrors": []
 }

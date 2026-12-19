@@ -669,21 +669,21 @@
     "igdb:405448": {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "url": "https://www.metacritic.com/game/xenoblade-chronicles-3/",
-      "checkedAt": "2026-12-15T23:00:31.212Z",
+      "checkedAt": "2026-12-19T09:10:21.975Z",
       "status": "ok",
       "matchedTitle": "Xenoblade Chronicles 3",
       "inheritedFrom": "xenoblade-chronicles-3",
       "name": "Xenoblade Chronicles 3",
       "platform": "nintendo-switch-2",
-      "critic": 87,
-      "criticCount": 8,
+      "critic": 88,
+      "criticCount": 11,
       "user": 8.8,
-      "userCount": 1975
+      "userCount": 1976
     },
     "igdb:339137": {
       "slug": "mouse-work",
       "url": "https://www.metacritic.com/game/mouse-work/",
-      "checkedAt": "2026-12-18T09:32:00.397Z",
+      "checkedAt": "2026-12-19T09:10:13.504Z",
       "status": "ok",
       "name": "Mouse Work",
       "platform": "nintendo-switch-2",
