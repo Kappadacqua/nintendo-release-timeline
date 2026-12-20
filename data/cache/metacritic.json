@@ -683,7 +683,7 @@
     "igdb:339137": {
       "slug": "mouse-work",
       "url": "https://www.metacritic.com/game/mouse-work/",
-      "checkedAt": "2026-12-19T09:10:13.504Z",
+      "checkedAt": "2026-12-20T09:19:07.834Z",
       "status": "ok",
       "name": "Mouse Work",
       "platform": "nintendo-switch-2",
@@ -695,12 +695,12 @@
     "igdb:407137": {
       "slug": "pokemon-pokopia-dazzling-decorations",
       "url": "https://www.metacritic.com/game/pokemon-pokopia-dazzling-decorations/",
-      "checkedAt": "2026-12-18T09:32:00.239Z",
+      "checkedAt": "2026-12-20T09:19:07.202Z",
       "status": "ok",
       "name": "Pokemon Pokopia: Dazzling Decorations",
       "platform": "nintendo-switch-2",
       "critic": null,
-      "criticCount": 2,
+      "criticCount": 3,
       "user": null,
       "userCount": null,
       "criticTbd": true,
