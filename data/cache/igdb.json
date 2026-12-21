@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T09:18:32.540Z",
+  "fetchedAt": "2026-12-21T10:29:17.925Z",
   "firstPartyIds": [
     164,
     408,
@@ -1566,7 +1566,6 @@
     222360,
     223953,
     65583,
-    84643,
     228549,
     228528,
     45142,
@@ -2990,7 +2989,8 @@
     433674,
     74809,
     433992,
-    402158
+    402158,
+    84643
   ],
   "games": [
     {
@@ -5621,6 +5621,15 @@
           },
           "developer": false,
           "publisher": true
+        },
+        {
+          "id": 437581,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
+          },
+          "developer": false,
+          "publisher": false
         }
       ],
       "name": "Pokkén Tournament DX",
@@ -7441,6 +7450,15 @@
           },
           "developer": false,
           "publisher": false
+        },
+        {
+          "id": 437586,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
+          },
+          "developer": false,
+          "publisher": false
         }
       ],
       "name": "Pokémon: Let's Go, Pikachu!",
@@ -8389,6 +8407,15 @@
           },
           "developer": false,
           "publisher": true
+        },
+        {
+          "id": 437587,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
+          },
+          "developer": false,
+          "publisher": false
         }
       ],
       "name": "Pokémon Sword",
@@ -9100,6 +9127,15 @@
           "company": {
             "id": 4248,
             "name": "Digital Works Entertainment"
+          },
+          "developer": false,
+          "publisher": false
+        },
+        {
+          "id": 437585,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
           },
           "developer": false,
           "publisher": false
@@ -12126,6 +12162,15 @@
           },
           "developer": false,
           "publisher": true
+        },
+        {
+          "id": 437589,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
+          },
+          "developer": false,
+          "publisher": false
         }
       ],
       "name": "Pokémon Sword & Pokémon Shield Double Pack",
@@ -12307,6 +12352,15 @@
           },
           "developer": false,
           "publisher": true
+        },
+        {
+          "id": 437588,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
+          },
+          "developer": false,
+          "publisher": false
         }
       ],
       "name": "Pokémon Shield",
@@ -29371,6 +29425,15 @@
           },
           "developer": true,
           "publisher": false
+        },
+        {
+          "id": 437539,
+          "company": {
+            "id": 1759,
+            "name": "Vanpool"
+          },
+          "developer": false,
+          "publisher": false
         }
       ],
       "name": "Kirby and the Forgotten Land",
@@ -31104,6 +31167,15 @@
           },
           "developer": false,
           "publisher": false
+        },
+        {
+          "id": 437592,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
+          },
+          "developer": false,
+          "publisher": false
         }
       ],
       "name": "Pokémon Violet",
@@ -31288,6 +31360,15 @@
           "company": {
             "id": 4248,
             "name": "Digital Works Entertainment"
+          },
+          "developer": false,
+          "publisher": false
+        },
+        {
+          "id": 437591,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
           },
           "developer": false,
           "publisher": false
@@ -45179,6 +45260,205 @@
       }
     },
     {
+      "id": 306143,
+      "artworks": [
+        {
+          "id": 140736,
+          "alpha_channel": false,
+          "height": 800,
+          "image_id": "ar30lc",
+          "width": 1600,
+          "artwork_type": 1
+        },
+        {
+          "id": 204196,
+          "alpha_channel": true,
+          "height": 1120,
+          "image_id": "ar4dk4",
+          "width": 1182,
+          "artwork_type": 1
+        },
+        {
+          "id": 204197,
+          "alpha_channel": true,
+          "height": 1091,
+          "image_id": "ar4dk5",
+          "width": 1280,
+          "artwork_type": 1
+        },
+        {
+          "id": 204198,
+          "alpha_channel": true,
+          "height": 1120,
+          "image_id": "ar4dk6",
+          "width": 1132,
+          "artwork_type": 1
+        },
+        {
+          "id": 204194,
+          "alpha_channel": false,
+          "height": 729,
+          "image_id": "ar4dk2",
+          "width": 1280,
+          "artwork_type": 1
+        },
+        {
+          "id": 204195,
+          "alpha_channel": false,
+          "height": 462,
+          "image_id": "ar4dk3",
+          "width": 1280,
+          "artwork_type": 1
+        }
+      ],
+      "cover": {
+        "id": 525905,
+        "image_id": "cob9sh"
+      },
+      "first_release_date": 1736985600,
+      "genres": [
+        {
+          "id": 8,
+          "name": "Platform"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 272856,
+          "company": {
+            "id": 4741,
+            "name": "Forever Entertainment S.A."
+          },
+          "developer": true,
+          "publisher": false
+        },
+        {
+          "id": 272855,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        }
+      ],
+      "name": "Donkey Kong Country Returns HD",
+      "parent_game": {
+        "id": 1100,
+        "name": "Donkey Kong Country Returns"
+      },
+      "platforms": [
+        508,
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 608296,
+          "date": 1736985600,
+          "platform": 130,
+          "y": 2025,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 861278,
+          "date": 1768953600,
+          "platform": 508,
+          "y": 2026,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 1347433,
+          "height": 720,
+          "image_id": "scsvop",
+          "width": 1280
+        },
+        {
+          "id": 1347434,
+          "height": 720,
+          "image_id": "scsvoq",
+          "width": 1280
+        },
+        {
+          "id": 1347436,
+          "height": 720,
+          "image_id": "scsvos",
+          "width": 1280
+        },
+        {
+          "id": 1347431,
+          "height": 720,
+          "image_id": "scsvon",
+          "width": 1280
+        },
+        {
+          "id": 1347435,
+          "height": 720,
+          "image_id": "scsvor",
+          "width": 1280
+        },
+        {
+          "id": 1347437,
+          "height": 720,
+          "image_id": "scsvot",
+          "width": 1280
+        },
+        {
+          "id": 1347432,
+          "height": 720,
+          "image_id": "scsvoo",
+          "width": 1280
+        }
+      ],
+      "slug": "donkey-kong-country-returns-hd",
+      "summary": "Donkey Kong and Diddy Kong are back for some ground-pounding action in this HD version of Donkey Kong Country Returns, originally released on the Wii system.\n\nPlay solo, or with a buddy in local two-player co-op, in an adventure brimming with hijinks where you can stomp obstacles, send mine carts careening, fly high on rocket barrels and even hitch a ride on Rambi the Rhino.\n\nExperience 80 a-peel-ing levels, including the additional ones from the Nintendo 3DS version.",
+      "websites": [
+        {
+          "id": 834420,
+          "url": "https://www.nintendo.com/us/store/products/donkey-kong-country-returns-hd-switch/",
+          "type": {
+            "id": 24,
+            "type": "Nintendo"
+          }
+        },
+        {
+          "id": 834421,
+          "url": "https://www.twitch.tv/directory/category/donkey-kong-country-returns-hd",
+          "type": {
+            "id": 6,
+            "type": "Twitch"
+          }
+        },
+        {
+          "id": 834422,
+          "url": "https://www.mariowiki.com/Donkey_Kong_Country_Returns_HD",
+          "type": {
+            "id": 2,
+            "type": "Community Wiki"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 9,
+        "type": "Remaster"
+      }
+    },
+    {
       "id": 306148,
       "artworks": [
         {
@@ -46458,205 +46738,6 @@
       "game_type": {
         "id": 3,
         "type": "Bundle"
-      }
-    },
-    {
-      "id": 306143,
-      "artworks": [
-        {
-          "id": 140736,
-          "alpha_channel": false,
-          "height": 800,
-          "image_id": "ar30lc",
-          "width": 1600,
-          "artwork_type": 1
-        },
-        {
-          "id": 204196,
-          "alpha_channel": true,
-          "height": 1120,
-          "image_id": "ar4dk4",
-          "width": 1182,
-          "artwork_type": 1
-        },
-        {
-          "id": 204197,
-          "alpha_channel": true,
-          "height": 1091,
-          "image_id": "ar4dk5",
-          "width": 1280,
-          "artwork_type": 1
-        },
-        {
-          "id": 204198,
-          "alpha_channel": true,
-          "height": 1120,
-          "image_id": "ar4dk6",
-          "width": 1132,
-          "artwork_type": 1
-        },
-        {
-          "id": 204194,
-          "alpha_channel": false,
-          "height": 729,
-          "image_id": "ar4dk2",
-          "width": 1280,
-          "artwork_type": 1
-        },
-        {
-          "id": 204195,
-          "alpha_channel": false,
-          "height": 462,
-          "image_id": "ar4dk3",
-          "width": 1280,
-          "artwork_type": 1
-        }
-      ],
-      "cover": {
-        "id": 525905,
-        "image_id": "cob9sh"
-      },
-      "first_release_date": 1736985600,
-      "genres": [
-        {
-          "id": 8,
-          "name": "Platform"
-        }
-      ],
-      "involved_companies": [
-        {
-          "id": 272856,
-          "company": {
-            "id": 4741,
-            "name": "Forever Entertainment S.A."
-          },
-          "developer": true,
-          "publisher": false
-        },
-        {
-          "id": 272855,
-          "company": {
-            "id": 70,
-            "name": "Nintendo"
-          },
-          "developer": false,
-          "publisher": true
-        }
-      ],
-      "name": "Donkey Kong Country Returns HD",
-      "parent_game": {
-        "id": 1100,
-        "name": "Donkey Kong Country Returns"
-      },
-      "platforms": [
-        508,
-        130
-      ],
-      "release_dates": [
-        {
-          "id": 608296,
-          "date": 1736985600,
-          "platform": 130,
-          "y": 2025,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        },
-        {
-          "id": 861278,
-          "date": 1768953600,
-          "platform": 508,
-          "y": 2026,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "id": 1347433,
-          "height": 720,
-          "image_id": "scsvop",
-          "width": 1280
-        },
-        {
-          "id": 1347434,
-          "height": 720,
-          "image_id": "scsvoq",
-          "width": 1280
-        },
-        {
-          "id": 1347436,
-          "height": 720,
-          "image_id": "scsvos",
-          "width": 1280
-        },
-        {
-          "id": 1347431,
-          "height": 720,
-          "image_id": "scsvon",
-          "width": 1280
-        },
-        {
-          "id": 1347435,
-          "height": 720,
-          "image_id": "scsvor",
-          "width": 1280
-        },
-        {
-          "id": 1347437,
-          "height": 720,
-          "image_id": "scsvot",
-          "width": 1280
-        },
-        {
-          "id": 1347432,
-          "height": 720,
-          "image_id": "scsvoo",
-          "width": 1280
-        }
-      ],
-      "slug": "donkey-kong-country-returns-hd",
-      "summary": "Donkey Kong and Diddy Kong are back for some ground-pounding action in this HD version of Donkey Kong Country Returns, originally released on the Wii system.\n\nPlay solo, or with a buddy in local two-player co-op, in an adventure brimming with hijinks where you can stomp obstacles, send mine carts careening, fly high on rocket barrels and even hitch a ride on Rambi the Rhino.\n\nExperience 80 a-peel-ing levels, including the additional ones from the Nintendo 3DS version.",
-      "websites": [
-        {
-          "id": 834420,
-          "url": "https://www.nintendo.com/us/store/products/donkey-kong-country-returns-hd-switch/",
-          "type": {
-            "id": 24,
-            "type": "Nintendo"
-          }
-        },
-        {
-          "id": 834421,
-          "url": "https://www.twitch.tv/directory/category/donkey-kong-country-returns-hd",
-          "type": {
-            "id": 6,
-            "type": "Twitch"
-          }
-        },
-        {
-          "id": 834422,
-          "url": "https://www.mariowiki.com/Donkey_Kong_Country_Returns_HD",
-          "type": {
-            "id": 2,
-            "type": "Community Wiki"
-          }
-        }
-      ],
-      "game_type": {
-        "id": 9,
-        "type": "Remaster"
       }
     },
     {
@@ -50592,6 +50673,118 @@
       "game_type": {
         "id": 2,
         "type": "Expansion"
+      }
+    },
+    {
+      "id": 230104,
+      "artworks": [
+        {
+          "id": 187573,
+          "alpha_channel": false,
+          "height": 472,
+          "image_id": "ar40qd",
+          "width": 472,
+          "artwork_type": 3
+        }
+      ],
+      "cover": {
+        "id": 479815,
+        "image_id": "coaa87"
+      },
+      "first_release_date": 1575504000,
+      "genres": [
+        {
+          "id": 8,
+          "name": "Platform"
+        }
+      ],
+      "involved_companies": [
+        {
+          "id": 369966,
+          "company": {
+            "id": 70,
+            "name": "Nintendo"
+          },
+          "developer": false,
+          "publisher": true
+        },
+        {
+          "id": 369967,
+          "company": {
+            "id": 45215,
+            "name": "Nintendo EPD Production Group No. 10"
+          },
+          "developer": true,
+          "publisher": false
+        }
+      ],
+      "name": "Super Mario Maker 2: A Legendary Update",
+      "parent_game": {
+        "id": 115276,
+        "name": "Super Mario Maker 2"
+      },
+      "platforms": [
+        130
+      ],
+      "release_dates": [
+        {
+          "id": 435244,
+          "date": 1575504000,
+          "platform": 130,
+          "y": 2019,
+          "date_format": {
+            "id": 0,
+            "format": "YYYYMMDD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "id": 1962774,
+          "height": 720,
+          "image_id": "sc162hi",
+          "width": 1280
+        },
+        {
+          "id": 1962775,
+          "height": 576,
+          "image_id": "sc162hj",
+          "width": 1024
+        },
+        {
+          "id": 1962776,
+          "height": 720,
+          "image_id": "sc162hk",
+          "width": 1280
+        }
+      ],
+      "slug": "super-mario-maker-2-a-legendary-update",
+      "summary": "Version 2.0.0 of Super Mario Maker.\n\nChanges:\n\nAdds Spikes, Pokeys, Frozen Coins, P Blocks, Dash Blocks, and Master Swords.\nAdds Ninji Speedruns, where players compete on official courses.\nAdded a new opening animation.\nAdded more search options in the detailed search section.\nChanged the way enemies spawn in slopes.\nImproved the course corruption system.",
+      "websites": [
+        {
+          "id": 515526,
+          "url": "https://supermariomaker.nintendo.com/",
+          "type": {
+            "id": 1,
+            "type": "Official Website"
+          }
+        },
+        {
+          "id": 1142137,
+          "url": "https://www.mariowiki.com/Super_Mario_Maker_2_update_history",
+          "type": {
+            "id": 2,
+            "type": "Community Wiki"
+          }
+        }
+      ],
+      "game_type": {
+        "id": 14,
+        "type": "Update"
       }
     },
     {
@@ -55571,6 +55764,15 @@
       ],
       "involved_companies": [
         {
+          "id": 437593,
+          "company": {
+            "id": 1393,
+            "name": "Creatures Inc."
+          },
+          "developer": false,
+          "publisher": false
+        },
+        {
           "id": 374615,
           "company": {
             "id": 1074,
@@ -55697,118 +55899,6 @@
       "game_type": {
         "id": 3,
         "type": "Bundle"
-      }
-    },
-    {
-      "id": 230104,
-      "artworks": [
-        {
-          "id": 187573,
-          "alpha_channel": false,
-          "height": 472,
-          "image_id": "ar40qd",
-          "width": 472,
-          "artwork_type": 3
-        }
-      ],
-      "cover": {
-        "id": 479815,
-        "image_id": "coaa87"
-      },
-      "first_release_date": 1575504000,
-      "genres": [
-        {
-          "id": 8,
-          "name": "Platform"
-        }
-      ],
-      "involved_companies": [
-        {
-          "id": 369966,
-          "company": {
-            "id": 70,
-            "name": "Nintendo"
-          },
-          "developer": false,
-          "publisher": true
-        },
-        {
-          "id": 369967,
-          "company": {
-            "id": 45215,
-            "name": "Nintendo EPD Production Group No. 10"
-          },
-          "developer": true,
-          "publisher": false
-        }
-      ],
-      "name": "Super Mario Maker 2: A Legendary Update",
-      "parent_game": {
-        "id": 115276,
-        "name": "Super Mario Maker 2"
-      },
-      "platforms": [
-        130
-      ],
-      "release_dates": [
-        {
-          "id": 435244,
-          "date": 1575504000,
-          "platform": 130,
-          "y": 2019,
-          "date_format": {
-            "id": 0,
-            "format": "YYYYMMDD"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "id": 1962774,
-          "height": 720,
-          "image_id": "sc162hi",
-          "width": 1280
-        },
-        {
-          "id": 1962775,
-          "height": 576,
-          "image_id": "sc162hj",
-          "width": 1024
-        },
-        {
-          "id": 1962776,
-          "height": 720,
-          "image_id": "sc162hk",
-          "width": 1280
-        }
-      ],
-      "slug": "super-mario-maker-2-a-legendary-update",
-      "summary": "Version 2.0.0 of Super Mario Maker.\n\nChanges:\n\nAdds Spikes, Pokeys, Frozen Coins, P Blocks, Dash Blocks, and Master Swords.\nAdds Ninji Speedruns, where players compete on official courses.\nAdded a new opening animation.\nAdded more search options in the detailed search section.\nChanged the way enemies spawn in slopes.\nImproved the course corruption system.",
-      "websites": [
-        {
-          "id": 515526,
-          "url": "https://supermariomaker.nintendo.com/",
-          "type": {
-            "id": 1,
-            "type": "Official Website"
-          }
-        },
-        {
-          "id": 1142137,
-          "url": "https://www.mariowiki.com/Super_Mario_Maker_2_update_history",
-          "type": {
-            "id": 2,
-            "type": "Community Wiki"
-          }
-        }
-      ],
-      "game_type": {
-        "id": 14,
-        "type": "Update"
       }
     },
     {
