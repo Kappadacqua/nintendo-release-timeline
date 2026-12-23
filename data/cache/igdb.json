@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T10:07:52.382Z",
+  "fetchedAt": "2026-12-23T09:55:14.939Z",
   "firstPartyIds": [
     164,
     408,
@@ -3549,7 +3549,7 @@
         }
       ],
       "slug": "pokemon-leafgreen-version",
-      "summary": "Pokémon LeafGreen Version and Pokémon FireRed Version are a pair of core series Generation III games that are set in the Kanto region. They were released in Japan on January 29, 2004, in North America on September 9, 2004, in Australia on September 23, 2004 and in Europe on October 1, 2004.\n\nAs the first remakes in the Pokémon franchise, the games revisit the original pair of Pokémon games, Pokémon Red and Green Versions, and so feature all of the characters, plot elements, and challenges of them, but with several important upgrades to bring them up to speed with other Generation III games.\n\nThe Game Boy Advance Wireless Adapter was initially included with the games when they were first released, eliminating the need for Game Link Cables when trading between the two games (and later Pokémon Emerald Version). In later copies, it was sold separately.\n\nFireRed and LeafGreen went on to become the second best-selling games of the Game Boy Advance, only behind Pokémon Ruby and Sapphire Versions. They also received Nintendo's Player's Choice awards.",
+      "summary": "Explore the Kanto region, discover wild Pokémon around every corner, and aim to complete your Pokédex as you battle your way to success. Earn badges as you develop winning strategies to use against experienced Gym Leaders, and uncover amazing secrets in your quest to be the best Trainer.\n\nPokémon FireRed Version and Pokémon LeafGreen Version also contain the Sevii islands, where even more Pokémon await.",
       "websites": [
         {
           "id": 205029,
@@ -36782,6 +36782,26 @@
           }
         }
       ],
+      "screenshots": [
+        {
+          "id": 2036514,
+          "height": 720,
+          "image_id": "sc17ndu",
+          "width": 1280
+        },
+        {
+          "id": 2036513,
+          "height": 720,
+          "image_id": "sc17ndt",
+          "width": 1280
+        },
+        {
+          "id": 2036515,
+          "height": 720,
+          "image_id": "sc17ndv",
+          "width": 1280
+        }
+      ],
       "slug": "cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda-octavos-ode",
       "summary": "Octavo's Ode is a free update for Cadence of Hyrule that introduces a new mode, also called Octavo's Ode, wherein Octavo is added as a playable character. Additionally, Dungeon Mode allows players to play through single dungeons without an overworld in a similar fashion to the classic Crypt of the NecroDancer.",
       "websites": [
@@ -54581,7 +54601,7 @@
         }
       ],
       "slug": "pokemon-firered-version",
-      "summary": "Pokémon FireRed Version and Pokémon LeafGreen Version are a pair of core series Generation III games that are set in the Kanto region. They were released in Japan on January 29, 2004, in North America on September 9, 2004, in Australia on September 23, 2004 and in Europe on October 1, 2004.\n\nAs the first remakes in the Pokémon franchise, the games revisit the original pair of Pokémon games, Pokémon Red and Green Versions, and so feature all of the characters, plot elements, and challenges of them, but with several important upgrades to bring them up to speed with other Generation III games.\n\nThe Game Boy Advance Wireless Adapter was initially included with the games when they were first released, eliminating the need for Game Link Cables when trading between the two games (and later Pokémon Emerald Version). In later copies, it was sold separately.\n\nFireRed and LeafGreen went on to become the second best-selling games of the Game Boy Advance, only behind Pokémon Ruby and Sapphire Versions. They also received Nintendo's Player's Choice awards.",
+      "summary": "Explore the Kanto region, discover wild Pokémon around every corner, and aim to complete your Pokédex as you battle your way to success. Earn badges as you develop winning strategies to use against experienced Gym Leaders, and uncover amazing secrets in your quest to be the best Trainer.\n\nPokémon FireRed Version and Pokémon LeafGreen Version also contain the Sevii islands, where even more Pokémon await.",
       "websites": [
         {
           "id": 196823,
