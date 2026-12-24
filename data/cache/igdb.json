@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T09:55:14.939Z",
+  "fetchedAt": "2026-12-24T10:16:42.779Z",
   "firstPartyIds": [
     164,
     408,
@@ -48714,6 +48714,12 @@
         "image_id": "codxdu"
       },
       "first_release_date": 1805328000,
+      "genres": [
+        {
+          "id": 12,
+          "name": "Role-playing (RPG)"
+        }
+      ],
       "involved_companies": [
         {
           "id": 313967,
@@ -78921,7 +78927,6 @@
         "id": 413050,
         "image_id": "co8upm"
       },
-      "first_release_date": 1798675200,
       "genres": [
         {
           "id": 12,
@@ -78956,41 +78961,11 @@
       ],
       "release_dates": [
         {
-          "id": 645235,
-          "date": 1798675200,
-          "platform": 6,
-          "y": 2026,
-          "date_format": {
-            "id": 2,
-            "format": "YYYY"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        },
-        {
-          "id": 645237,
-          "date": 1798675200,
-          "platform": 167,
-          "y": 2026,
-          "date_format": {
-            "id": 2,
-            "format": "YYYY"
-          },
-          "release_region": {
-            "id": 8,
-            "region": "worldwide"
-          }
-        },
-        {
-          "id": 645238,
-          "date": 1798675200,
+          "id": 1015463,
           "platform": 130,
-          "y": 2026,
           "date_format": {
-            "id": 2,
-            "format": "YYYY"
+            "id": 7,
+            "format": "TBD"
           },
           "release_region": {
             "id": 8,
@@ -78998,13 +78973,35 @@
           }
         },
         {
-          "id": 899051,
-          "date": 1798675200,
+          "id": 1015464,
           "platform": 508,
-          "y": 2026,
           "date_format": {
-            "id": 2,
-            "format": "YYYY"
+            "id": 7,
+            "format": "TBD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 1015465,
+          "platform": 6,
+          "date_format": {
+            "id": 7,
+            "format": "TBD"
+          },
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 1015466,
+          "platform": 167,
+          "date_format": {
+            "id": 7,
+            "format": "TBD"
           },
           "release_region": {
             "id": 8,

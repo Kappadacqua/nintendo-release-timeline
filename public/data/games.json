@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:55:55.030Z",
+  "generatedAt": "2026-12-24T10:17:17.011Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -640,7 +640,7 @@
         }
       },
       "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_3D_World",
+        "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_3D_World_%2B_Bowser%27s_Fury",
         "nintendoWiki": "https://nintendo.fandom.com/wiki/Super_Mario_3D_World_%2B_Bowser's_Fury",
         "nintendoStore": "https://www.nintendo.it/-/-1832228.html"
       },
@@ -4138,7 +4138,9 @@
       "summary": "An online multiplayer PvPvE game where players vie for supremacy among themselves and against challenging foes. Play as the \"Bloodsworn\"; a group that has transcended human strength thanks to their special blood, and throw yourself into a violent fray for \"First Blood\" as the twilight of humanity approaches. The moontears will flow for one and one alone.",
       "backgroundUrl": "https://images.igdb.com/igdb/image/upload/t_1080p/scw2ws.jpg",
       "developer": "FromSoftware",
-      "genres": [],
+      "genres": [
+        "RPG"
+      ],
       "releaseDates": {
         "JP": "2027-03-18",
         "EU": "2027-03-18",
