@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T10:16:42.779Z",
+  "fetchedAt": "2026-12-25T10:26:14.928Z",
   "opencritic": {
     "enabled": true,
     "searchesUsed": 3,
@@ -11,9 +11,9 @@
   },
   "metacritic": {
     "enabled": true,
-    "due": 0,
-    "checked": 0,
-    "requestsUsed": 0,
+    "due": 2,
+    "checked": 2,
+    "requestsUsed": 4,
     "budgetExhausted": false,
     "stoppedBecause": null,
     "errors": []

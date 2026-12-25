@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T10:16:42.779Z",
+  "fetchedAt": "2026-12-25T10:26:14.928Z",
   "firstPartyIds": [
     164,
     408,
@@ -77242,12 +77242,20 @@
       "id": 129240,
       "artworks": [
         {
-          "id": 15418,
+          "id": 342630,
           "alpha_channel": false,
           "height": 1080,
-          "image_id": "arbwa",
+          "image_id": "ar7cdi",
           "width": 1920,
-          "artwork_type": 1
+          "artwork_type": 3
+        },
+        {
+          "id": 342631,
+          "alpha_channel": false,
+          "height": 620,
+          "image_id": "ar7cdj",
+          "width": 1920,
+          "artwork_type": 2
         },
         {
           "id": 193460,
