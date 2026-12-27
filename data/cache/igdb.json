@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T09:53:35.281Z",
+  "fetchedAt": "2026-12-27T10:13:38.382Z",
   "firstPartyIds": [
     164,
     408,
@@ -30735,15 +30735,15 @@
       ],
       "screenshots": [
         {
-          "id": 738280,
-          "height": 720,
-          "image_id": "scftns",
-          "width": 1280
-        },
-        {
           "id": 738276,
           "height": 720,
           "image_id": "scftno",
+          "width": 1280
+        },
+        {
+          "id": 738280,
+          "height": 720,
+          "image_id": "scftns",
           "width": 1280
         },
         {
