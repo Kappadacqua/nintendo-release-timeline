@@ -593,7 +593,7 @@
     "igdb:423780": {
       "slug": "fire-emblem-fortunes-weave-expansion-pass",
       "url": "https://www.metacritic.com/game/fire-emblem-fortunes-weave-expansion-pass/",
-      "checkedAt": "2026-12-22T10:09:29.484Z",
+      "checkedAt": "2026-12-29T10:55:09.971Z",
       "status": "ok",
       "name": "Fire Emblem: Fortune's Weave - Expansion Pass",
       "platform": "nintendo-switch-2",
@@ -607,14 +607,14 @@
     "igdb:405451": {
       "slug": "nintendo-switch-sports-resort",
       "url": "https://www.metacritic.com/game/nintendo-switch-sports-resort/",
-      "checkedAt": "2026-12-22T10:09:22.079Z",
+      "checkedAt": "2026-12-29T10:55:04.621Z",
       "status": "ok",
       "name": "Nintendo Switch Sports Resort",
       "platform": "nintendo-switch-2",
       "critic": 79,
       "criticCount": 96,
       "user": 8.3,
-      "userCount": 359
+      "userCount": 368
     },
     "igdb:403828": {
       "slug": "beyond-the-dark-nightwatch",
@@ -645,14 +645,14 @@
     "igdb:405460": {
       "slug": "the-legend-of-zelda-ocarina-of-time-2026",
       "url": "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/",
-      "checkedAt": "2026-12-22T10:09:10.090Z",
+      "checkedAt": "2026-12-29T10:54:58.597Z",
       "status": "ok",
       "name": "The Legend of Zelda: Ocarina of Time",
       "platform": "nintendo-switch-2",
       "critic": 95,
       "criticCount": 150,
       "user": 9,
-      "userCount": 42489
+      "userCount": 42807
     },
     "igdb:417169": {
       "slug": "pikmin-4-nintendo-switch-2-edition-dandori-academy",
@@ -683,14 +683,14 @@
     "igdb:339137": {
       "slug": "mouse-work",
       "url": "https://www.metacritic.com/game/mouse-work/",
-      "checkedAt": "2026-12-26T09:54:07.698Z",
+      "checkedAt": "2026-12-29T10:54:58.463Z",
       "status": "ok",
       "name": "Mouse Work",
       "platform": "nintendo-switch-2",
-      "critic": 80,
-      "criticCount": 6,
-      "user": 8,
-      "userCount": 4
+      "critic": 81,
+      "criticCount": 8,
+      "user": 7.8,
+      "userCount": 5
     },
     "igdb:407137": {
       "slug": "pokemon-pokopia-dazzling-decorations",
