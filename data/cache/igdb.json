@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T10:54:24.015Z",
+  "fetchedAt": "2026-12-30T10:40:58.191Z",
   "firstPartyIds": [
     164,
     408,
@@ -23738,12 +23738,6 @@
           "width": 1920
         },
         {
-          "id": 424197,
-          "height": 1080,
-          "image_id": "sc93b9",
-          "width": 1920
-        },
-        {
           "id": 424198,
           "height": 1080,
           "image_id": "sc93ba",
@@ -23753,6 +23747,12 @@
           "id": 424199,
           "height": 1080,
           "image_id": "sc93bb",
+          "width": 1920
+        },
+        {
+          "id": 424197,
+          "height": 1080,
+          "image_id": "sc93b9",
           "width": 1920
         }
       ],
@@ -39102,7 +39102,7 @@
         }
       ],
       "slug": "mario-kart-8-deluxe-plus-booster-course-pass",
-      "summary": "A digital bundle of Mario Kart 8 Deluxe that comes pre-installed with the Booster Course Pass.",
+      "summary": "A bundle of Mario Kart 8 Deluxe that comes pre-installed with the Booster Course Pass.",
       "websites": [
         {
           "id": 543963,
