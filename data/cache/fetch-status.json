@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-30T10:40:58.191Z",
+  "fetchedAt": "2026-12-31T10:49:06.374Z",
   "opencritic": {
     "enabled": true,
-    "searchesUsed": 0,
-    "requestsUsed": 0,
+    "searchesUsed": 3,
+    "requestsUsed": 1,
     "budgetExhausted": false,
     "stoppedBecause": null,
     "errors": [],
