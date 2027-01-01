@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:49:42.124Z",
+  "generatedAt": "2027-01-01T10:59:57.983Z",
   "games": [
     {
       "id": "free-update:arms",
@@ -3964,10 +3964,10 @@
         },
         "user": {
           "metacritic": {
-            "value": 7.8,
+            "value": 8.4,
             "scale": 10,
-            "normalized": 78,
-            "count": 5
+            "normalized": 84,
+            "count": 10
           },
           "backloggd": null
         }
@@ -4023,6 +4023,10 @@
           {
             "date": "2026-12-29",
             "normalized": 78
+          },
+          {
+            "date": "2027-01-01",
+            "normalized": 84
           }
         ]
       }
